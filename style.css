@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR","Apple SD Gothic Neo",sans-serif;background:#eef4f0;color:#1d2b24;min-height:100vh}
+#app{max-width:520px;margin:0 auto;padding:16px}
+.card{background:#fff;border-radius:18px;padding:20px;box-shadow:0 4px 18px rgba(0,0,0,.06)}
+.hidden{display:none!important}
+h1{margin:0 0 6px;color:#2f7d5b}
+h2{margin:0 0 12px}
+.muted{color:#6b7c73;font-size:14px;margin:4px 0 12px}
+.label{display:block;font-weight:600;margin:14px 0 8px;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid #cfe0d6;background:#fff;border-radius:999px;padding:8px 14px;font-size:15px;cursor:pointer}
+.chip.on{background:#2f7d5b;border-color:#2f7d5b;color:#fff}
+button{font:inherit;cursor:pointer;border-radius:12px;border:2px solid #2f7d5b;background:#fff;color:#2f7d5b;padding:12px 16px;font-weight:600}
+button.primary{background:#2f7d5b;color:#fff;width:100%;margin-top:18px}
+button.link{border:none;background:none;width:100%;margin-top:6px;text-decoration:underline}
+button:disabled{opacity:.5}
+.top{display:flex;justify-content:space-between;font-weight:600;font-size:14px}
+.bar{height:6px;background:#e3ece7;border-radius:3px;margin:8px 0 4px;overflow:hidden}
+#barFill{height:100%;background:#2f7d5b;width:0;transition:width .2s}
+.prompt{font-size:30px;font-weight:700;text-align:center;margin:10px 0 18px;line-height:1.3;word-break:keep-all}
+.prompt .emoji{font-size:64px;display:block}
+.prompt .sub{display:block;font-size:16px;font-weight:500;color:#6b7c73;margin-top:4px}
+.options{display:grid;gap:10px}
+.opt{text-align:left;color:#1d2b24;border-color:#d9e5de;font-size:18px;font-weight:500;padding:14px 16px;min-height:54px}
+.opt .sub{display:block;font-size:13px;color:#6b7c73;font-weight:400}
+.opt.correct{background:#dff5e7;border-color:#2f9d5f}
+.opt.wrong{background:#fde3e3;border-color:#d64545}
+.final{font-size:44px;font-weight:800;text-align:center;color:#2f7d5b}
+.final small{display:block;font-size:16px;color:#6b7c73;font-weight:500}
+.row{display:grid;gap:8px}
+.row button{width:100%;margin-top:0}
+.row .primary{margin-top:14px}
+#review h3{margin:20px 0 8px;font-size:16px}
+.mist{border-left:4px solid #d64545;background:#fff7f7;border-radius:8px;padding:10px 12px;margin-bottom:8px;font-size:15px}
+.mist b{font-size:17px}
+.mist .bad{color:#c03535}
+.mist .good{color:#24804c}

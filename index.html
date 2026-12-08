@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Korean Quiz — 4과 · 6과 · 8과</title>
+<meta name="theme-color" content="#2f7d5b">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <section id="start" class="card">
+    <h1>한국어 퀴즈</h1>
+    <p class="muted" id="summary"></p>
+    <label class="label">Topics</label>
+    <div id="cats" class="chips"></div>
+    <label class="label">Questions</label>
+    <div id="counts" class="chips"></div>
+    <button id="startBtn" class="primary">Start</button>
+  </section>
+
+  <section id="quiz" class="card hidden">
+    <div class="top">
+      <span id="progress"></span>
+      <span id="score"></span>
+    </div>
+    <div class="bar"><div id="barFill"></div></div>
+    <p id="qtype" class="muted"></p>
+    <div id="prompt" class="prompt"></div>
+    <div id="options" class="options"></div>
+    <button id="nextBtn" class="primary hidden">Next</button>
+  </section>
+
+  <section id="result" class="card hidden">
+    <h2>Result</h2>
+    <div id="final" class="final"></div>
+    <div class="row">
+      <button id="retryBtn" class="primary">Retry (new variants)</button>
+      <button id="retryWrongBtn">Retry only mistakes</button>
+    </div>
+    <button id="homeBtn" class="link">Change settings</button>
+    <div id="review"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
