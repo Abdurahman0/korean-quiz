@@ -35,3 +35,12 @@ button:disabled{opacity:.5}
 .mist b{font-size:17px}
 .mist .bad{color:#c03535}
 .mist .good{color:#24804c}
+.opt.chosen{border-width:3px}
+.opt.correct.chosen{background:#c9efd7}
+.opt:disabled{opacity:1}
+.opt.correct::after{content:" ✓";color:#24804c;font-weight:700}
+.opt.wrong::after{content:" ✗";color:#c03535;font-weight:700}
+.feedback{margin-top:14px;padding:12px 14px;border-radius:12px;font-size:17px;font-weight:600}
+.feedback .sub{display:block;font-size:14px;font-weight:400;color:#4d5d55;margin-top:4px}
+.feedback.ok{background:#dff5e7;color:#1e7244}
+.feedback.bad{background:#fde3e3;color:#b02e2e}

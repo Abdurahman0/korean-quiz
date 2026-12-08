@@ -64,15 +64,33 @@ function render() {
     o.el = b; box.appendChild(b);
   });
   $("nextBtn").classList.add("hidden");
+  $("feedback").classList.add("hidden");
 }
 
 function answer(q, o, btn) {
+  if (q.answered) return;
+  q.answered = true;
   q.options.forEach((x) => { x.el.disabled = true; if (x.w === q.answer) x.el.classList.add("correct"); });
-  if (o.w === q.answer) correct++;
-  else { btn.classList.add("wrong"); mistakes.push({ q, chosen: o }); }
+  const a = q.options.find((x) => x.w === q.answer);
+  const w = q.answer;
+  const gloss = `${esc(w.ko)} = ${esc(w.en)} · ${esc(w.uz)}`;
+  const fb = $("feedback");
+  if (o.w === q.answer) {
+    correct++;
+    btn.classList.add("chosen");
+    fb.className = "feedback ok";
+    fb.innerHTML = `✓ Correct! <span class="sub">${gloss}</span>`;
+  } else {
+    btn.classList.add("wrong", "chosen");
+    mistakes.push({ q, chosen: o });
+    fb.className = "feedback bad";
+    fb.innerHTML = `✗ Wrong — correct answer: <b>${esc(a.main)}</b><span class="sub">${gloss}</span>`;
+  }
   $("score").textContent = `✓ ${correct}`;
-  $("nextBtn").textContent = idx + 1 < questions.length ? "Next" : "See result";
+  $("nextBtn").textContent = idx + 1 < questions.length ? "Next →" : "See result";
   $("nextBtn").classList.remove("hidden");
+  $("nextBtn").focus({ preventScroll: true });
+  fb.scrollIntoView({ block: "nearest", behavior: "smooth" });
 }
 
 function next() { idx++; if (idx < questions.length) render(); else finish(); }
@@ -118,6 +136,10 @@ function setup() {
     startQuiz(count === "All" ? pool : pool.slice(0, count));
   };
   $("nextBtn").onclick = next;
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" || document.activeElement === $("nextBtn") || $("quiz").classList.contains("hidden") || $("nextBtn").classList.contains("hidden")) return;
+    e.preventDefault(); next();
+  });
   $("retryBtn").onclick = () => startQuiz(lastPool);
   $("retryWrongBtn").onclick = () => startQuiz([...new Set(mistakes.map((m) => m.q.word))]);
   $("homeBtn").onclick = () => show("start");
