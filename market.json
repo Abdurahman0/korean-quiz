@@ -1,0 +1,2674 @@
+{
+"title": "Bozor ishi — 시장 일",
+"lang": "uz",
+"source": "Market part-time job vocabulary (user request, 2026-12-10)",
+"categories": {
+"commands": "Buyruqlar",
+"sentences": "Xo'jayin gaplari",
+"places": "Joylar",
+"items": "Buyumlar",
+"veg": "Sabzavotlar",
+"fruit": "Mevalar",
+"grains": "Don, dukkakli",
+"meat": "Go'sht, tuxum",
+"fish": "Baliq, dengiz",
+"other": "Ziravor va boshqa",
+"colors": "Ranglar",
+"numbers": "Sonlar va o'lchov",
+"replies": "Javoblar"
+},
+"words": [
+{
+"ko": "가져와",
+"uz": "olib kel",
+"cat": "commands",
+"polite": "가져오세요"
+},
+{
+"ko": "갖다 줘",
+"uz": "olib kelib ber",
+"cat": "commands",
+"polite": "갖다 주세요"
+},
+{
+"ko": "갖다 놔",
+"uz": "olib borib qo'y",
+"cat": "commands",
+"polite": "갖다 놓으세요"
+},
+{
+"ko": "가 봐",
+"uz": "borib ko'r (bor-chi)",
+"cat": "commands",
+"polite": "가 보세요"
+},
+{
+"ko": "이리 와",
+"uz": "bu yoqqa kel",
+"cat": "commands",
+"polite": "이리 오세요"
+},
+{
+"ko": "와 봐",
+"uz": "kel-chi (kelib ko'r)",
+"cat": "commands",
+"polite": "와 보세요"
+},
+{
+"ko": "따라와",
+"uz": "orqamdan yur",
+"cat": "commands",
+"polite": "따라오세요"
+},
+{
+"ko": "옮겨",
+"uz": "ko'chir (boshqa joyga olib o't)",
+"cat": "commands",
+"polite": "옮기세요"
+},
+{
+"ko": "놔 / 둬",
+"uz": "qo'y",
+"cat": "commands",
+"polite": "놓으세요 / 두세요"
+},
+{
+"ko": "올려",
+"uz": "tepaga qo'y (ko'tarib qo'y)",
+"cat": "commands",
+"polite": "올리세요",
+"opp": "내려"
+},
+{
+"ko": "내려",
+"uz": "pastga tushir",
+"cat": "commands",
+"polite": "내리세요"
+},
+{
+"ko": "들어",
+"uz": "ko'tar (qo'lga ol)",
+"cat": "commands",
+"polite": "드세요 (들다)"
+},
+{
+"ko": "꺼내",
+"uz": "chiqar (ichidan olib chiq)",
+"cat": "commands",
+"polite": "꺼내세요",
+"opp": "넣어"
+},
+{
+"ko": "넣어",
+"uz": "ichiga qo'y",
+"cat": "commands",
+"polite": "넣으세요",
+"g": "putin"
+},
+{
+"ko": "담아",
+"uz": "idishga / paketga sol",
+"cat": "commands",
+"polite": "담으세요",
+"g": "putin"
+},
+{
+"ko": "채워",
+"uz": "to'ldir",
+"cat": "commands",
+"polite": "채우세요",
+"opp": "비워"
+},
+{
+"ko": "비워",
+"uz": "bo'shat",
+"cat": "commands",
+"polite": "비우세요"
+},
+{
+"ko": "정리해",
+"uz": "tartibga keltir",
+"cat": "commands",
+"polite": "정리하세요"
+},
+{
+"ko": "치워",
+"uz": "yig'ishtirib ol (olib tashla)",
+"cat": "commands",
+"polite": "치우세요"
+},
+{
+"ko": "버려",
+"uz": "tashlab yubor",
+"cat": "commands",
+"polite": "버리세요"
+},
+{
+"ko": "닦아",
+"uz": "art (latta bilan)",
+"cat": "commands",
+"polite": "닦으세요"
+},
+{
+"ko": "쓸어",
+"uz": "supur",
+"cat": "commands",
+"polite": "쓰세요"
+},
+{
+"ko": "씻어",
+"uz": "yuv",
+"cat": "commands",
+"polite": "씻으세요"
+},
+{
+"ko": "물 뿌려",
+"uz": "suv sep",
+"cat": "commands",
+"polite": "물 뿌리세요"
+},
+{
+"ko": "털어",
+"uz": "qoqib tashla",
+"cat": "commands",
+"polite": "터세요"
+},
+{
+"ko": "포장해",
+"uz": "o'ra (qadoqla)",
+"cat": "commands",
+"polite": "포장하세요"
+},
+{
+"ko": "잘라",
+"uz": "kes",
+"cat": "commands",
+"polite": "자르세요",
+"g": "cut"
+},
+{
+"ko": "썰어",
+"uz": "to'g'ra (bo'laklab kes)",
+"cat": "commands",
+"polite": "써세요",
+"g": "cut"
+},
+{
+"ko": "까",
+"uz": "po'stini archi",
+"cat": "commands",
+"polite": "까세요",
+"g": "peel"
+},
+{
+"ko": "껍질 벗겨",
+"uz": "po'stini shil",
+"cat": "commands",
+"polite": "껍질 벗기세요",
+"g": "peel"
+},
+{
+"ko": "다듬어",
+"uz": "tozalab tayyorla (keraksiz joyini olib tashla)",
+"cat": "commands",
+"polite": "다듬으세요"
+},
+{
+"ko": "세어 봐",
+"uz": "sanab ko'r",
+"cat": "commands",
+"polite": "세어 보세요"
+},
+{
+"ko": "확인해",
+"uz": "tekshir",
+"cat": "commands",
+"polite": "확인하세요"
+},
+{
+"ko": "달아 봐",
+"uz": "tortib ko'r (tarozida)",
+"cat": "commands",
+"polite": "달아 보세요"
+},
+{
+"ko": "열어",
+"uz": "och",
+"cat": "commands",
+"polite": "여세요",
+"opp": "닫아"
+},
+{
+"ko": "닫아",
+"uz": "yop (eshik, qopqoq)",
+"cat": "commands",
+"polite": "닫으세요",
+"g": "close"
+},
+{
+"ko": "덮어",
+"uz": "ustini yop (bilan qopla)",
+"cat": "commands",
+"polite": "덮으세요",
+"g": "close"
+},
+{
+"ko": "켜",
+"uz": "yoq (chiroq, mashina)",
+"cat": "commands",
+"polite": "켜세요",
+"opp": "꺼"
+},
+{
+"ko": "꺼",
+"uz": "o'chir",
+"cat": "commands",
+"polite": "끄세요"
+},
+{
+"ko": "기다려",
+"uz": "kut",
+"cat": "commands",
+"polite": "기다리세요"
+},
+{
+"ko": "도와줘",
+"uz": "yordam ber",
+"cat": "commands",
+"polite": "도와주세요"
+},
+{
+"ko": "빨리 해",
+"uz": "tez qil",
+"cat": "commands",
+"polite": "빨리 하세요"
+},
+{
+"ko": "천천히 해",
+"uz": "sekin qil",
+"cat": "commands",
+"polite": "천천히 하세요"
+},
+{
+"ko": "조심해",
+"uz": "ehtiyot bo'l",
+"cat": "commands",
+"polite": "조심하세요"
+},
+{
+"ko": "하지 마",
+"uz": "qilma",
+"cat": "commands",
+"polite": "하지 마세요"
+},
+{
+"ko": "만지지 마",
+"uz": "tegma (ushlama)",
+"cat": "commands",
+"polite": "만지지 마세요"
+},
+{
+"ko": "실어",
+"uz": "yukla (mashinaga)",
+"cat": "commands",
+"polite": "실으세요"
+},
+{
+"ko": "접어",
+"uz": "bukla",
+"cat": "commands",
+"polite": "접으세요",
+"opp": "펴"
+},
+{
+"ko": "펴",
+"uz": "yoy (tekisla)",
+"cat": "commands",
+"polite": "펴세요"
+},
+{
+"ko": "묶어",
+"uz": "bog'la",
+"cat": "commands",
+"polite": "묶으세요"
+},
+{
+"ko": "쌓아",
+"uz": "ustma-ust taxla",
+"cat": "commands",
+"polite": "쌓으세요"
+},
+{
+"ko": "밀어",
+"uz": "itar",
+"cat": "commands",
+"polite": "미세요",
+"opp": "당겨"
+},
+{
+"ko": "당겨",
+"uz": "tort (o'zingga)",
+"cat": "commands",
+"polite": "당기세요"
+},
+{
+"ko": "붙여",
+"uz": "yopishtir",
+"cat": "commands",
+"polite": "붙이세요",
+"opp": "떼"
+},
+{
+"ko": "떼",
+"uz": "ko'chirib ol (yopishganini)",
+"cat": "commands",
+"polite": "떼세요"
+},
+{
+"ko": "걸어 놔",
+"uz": "osib qo'y (ilib qo'y)",
+"cat": "commands",
+"polite": "걸어 놓으세요"
+},
+{
+"ko": "꽂아",
+"uz": "suqib qo'y (tiqib qo'y)",
+"cat": "commands",
+"polite": "꽂으세요"
+},
+{
+"ko": "바꿔",
+"uz": "almashtir",
+"cat": "commands",
+"polite": "바꾸세요"
+},
+{
+"ko": "섞어",
+"uz": "aralashtir",
+"cat": "commands",
+"polite": "섞으세요"
+},
+{
+"ko": "나눠",
+"uz": "bo'l (taqsimla)",
+"cat": "commands",
+"polite": "나누세요"
+},
+{
+"ko": "골라",
+"uz": "tanla (saralab ajrat)",
+"cat": "commands",
+"polite": "고르세요"
+},
+{
+"ko": "비켜",
+"uz": "yo'l ber (chetga o't)",
+"cat": "commands",
+"polite": "비키세요"
+},
+{
+"ko": "말해",
+"uz": "ayt",
+"cat": "commands",
+"polite": "말하세요"
+},
+{
+"ko": "물어봐",
+"uz": "so'ra",
+"cat": "commands",
+"polite": "물어보세요"
+},
+{
+"ko": "불러",
+"uz": "chaqir",
+"cat": "commands",
+"polite": "부르세요"
+},
+{
+"ko": "데려와",
+"uz": "(odamni) olib kel",
+"cat": "commands",
+"polite": "데려오세요"
+},
+{
+"ko": "계산해",
+"uz": "hisobla (pulini ol)",
+"cat": "commands",
+"polite": "계산하세요"
+},
+{
+"ko": "팔아",
+"uz": "sot",
+"cat": "commands",
+"polite": "파세요"
+},
+{
+"ko": "시작해",
+"uz": "boshla",
+"cat": "commands",
+"polite": "시작하세요"
+},
+{
+"ko": "끝내",
+"uz": "tugat",
+"cat": "commands",
+"polite": "끝내세요"
+},
+{
+"ko": "쉬어",
+"uz": "dam ol",
+"cat": "commands",
+"polite": "쉬세요"
+},
+{
+"ko": "데워",
+"uz": "isit",
+"cat": "commands",
+"polite": "데우세요"
+},
+{
+"ko": "얼려",
+"uz": "muzlat",
+"cat": "commands",
+"polite": "얼리세요",
+"opp": "녹여"
+},
+{
+"ko": "녹여",
+"uz": "erit (muzdan chiqar)",
+"cat": "commands",
+"polite": "녹이세요"
+},
+{
+"ko": "창고에서 박스 가져와",
+"uz": "Ombordan quti olib kel",
+"cat": "sentences"
+},
+{
+"ko": "이거 차에 실어",
+"uz": "Buni mashinaga yukla",
+"cat": "sentences"
+},
+{
+"ko": "차에서 물건 내려",
+"uz": "Mashinadan mollarni tushir",
+"cat": "sentences"
+},
+{
+"ko": "이거 저쪽으로 옮겨",
+"uz": "Buni u tomonga ko'chir",
+"cat": "sentences"
+},
+{
+"ko": "이거 냉장고에 넣어",
+"uz": "Buni xolodilnikka qo'y",
+"cat": "sentences"
+},
+{
+"ko": "냉동고에서 생선 꺼내",
+"uz": "Morozilnikdan baliqni chiqar",
+"cat": "sentences"
+},
+{
+"ko": "진열대 채워",
+"uz": "Rastani to'ldir",
+"cat": "sentences"
+},
+{
+"ko": "여기 좀 치워",
+"uz": "Bu yerni yig'ishtir",
+"cat": "sentences"
+},
+{
+"ko": "바닥 쓸고 닦아",
+"uz": "Polni supurib, art",
+"cat": "sentences"
+},
+{
+"ko": "박스 접어서 버려",
+"uz": "Qutini buklab tashla",
+"cat": "sentences"
+},
+{
+"ko": "얼음 좀 갖다 줘",
+"uz": "Muz olib kelib ber",
+"cat": "sentences"
+},
+{
+"ko": "이거 봉투에 담아",
+"uz": "Buni paketga sol",
+"cat": "sentences"
+},
+{
+"ko": "손님 오셨어, 가 봐",
+"uz": "Mijoz keldi, borib ko'r",
+"cat": "sentences"
+},
+{
+"ko": "잠깐 가게 좀 봐 줘",
+"uz": "Bir oz do'konga qarab tur",
+"cat": "sentences"
+},
+{
+"ko": "이거 몇 개 있는지 세어 봐",
+"uz": "Bundan nechta borligini sanab ko'r",
+"cat": "sentences"
+},
+{
+"ko": "끝나면 말해",
+"uz": "Tugagach, ayt",
+"cat": "sentences"
+},
+{
+"ko": "양파 한 박스 가져와",
+"uz": "Bir quti piyoz olib kel",
+"cat": "sentences"
+},
+{
+"ko": "당근 씻어",
+"uz": "Sabzini yuv",
+"cat": "sentences"
+},
+{
+"ko": "대파 다듬어",
+"uz": "Ko'k piyozni (pa) tozalab tayyorla",
+"cat": "sentences"
+},
+{
+"ko": "감자 박스 창고에 갖다 놔",
+"uz": "Kartoshka qutisini omborga olib borib qo'y",
+"cat": "sentences"
+},
+{
+"ko": "사과 진열대에 올려",
+"uz": "Olmani rastaga qo'y",
+"cat": "sentences"
+},
+{
+"ko": "배추 트럭에서 내려",
+"uz": "Pekin karamini yuk mashinasidan tushir",
+"cat": "sentences"
+},
+{
+"ko": "수박 조심해서 옮겨",
+"uz": "Tarvuzni ehtiyot bo'lib ko'chir",
+"cat": "sentences"
+},
+{
+"ko": "생선에 얼음 채워",
+"uz": "Baliqqa muz sol",
+"cat": "sentences"
+},
+{
+"ko": "고추 한 봉지 담아",
+"uz": "Bir paket qalampir sol",
+"cat": "sentences"
+},
+{
+"ko": "토마토 상자 열어",
+"uz": "Pomidor qutisini och",
+"cat": "sentences"
+},
+{
+"ko": "냉장고 문 닫아",
+"uz": "Xolodilnik eshigini yop",
+"cat": "sentences"
+},
+{
+"ko": "불 켜",
+"uz": "Chiroqni yoq",
+"cat": "sentences"
+},
+{
+"ko": "불 꺼",
+"uz": "Chiroqni o'chir",
+"cat": "sentences"
+},
+{
+"ko": "쓰레기 버려",
+"uz": "Axlatni tashla",
+"cat": "sentences"
+},
+{
+"ko": "쓰레기통 비워",
+"uz": "Axlat qutisini bo'shat",
+"cat": "sentences"
+},
+{
+"ko": "계산대 닦아",
+"uz": "Kassani art",
+"cat": "sentences"
+},
+{
+"ko": "바구니 가져와",
+"uz": "Savat olib kel",
+"cat": "sentences"
+},
+{
+"ko": "카트 밖에 갖다 놔",
+"uz": "Aravachani tashqariga olib borib qo'y",
+"cat": "sentences"
+},
+{
+"ko": "마늘 까",
+"uz": "Sarimsoqni archi",
+"cat": "sentences"
+},
+{
+"ko": "이거 저울에 달아 봐",
+"uz": "Buni tarozida tortib ko'r",
+"cat": "sentences"
+},
+{
+"ko": "고기 랩으로 포장해",
+"uz": "Go'shtni plyonka bilan o'ra",
+"cat": "sentences"
+},
+{
+"ko": "박스 테이프로 붙여",
+"uz": "Qutini skotch bilan yopishtir",
+"cat": "sentences"
+},
+{
+"ko": "대파 묶어",
+"uz": "Ko'k piyozni bog'la",
+"cat": "sentences"
+},
+{
+"ko": "오이 깨끗하게 씻어",
+"uz": "Bodringni toza yuv",
+"cat": "sentences"
+},
+{
+"ko": "무 반으로 잘라",
+"uz": "Turpni yarmidan kes",
+"cat": "sentences"
+},
+{
+"ko": "계란 한 판 갖다 줘",
+"uz": "Bir lotok tuxum olib kelib ber",
+"cat": "sentences"
+},
+{
+"ko": "귤 박스 여기에 쌓아",
+"uz": "Mandarin qutilarini shu yerga taxla",
+"cat": "sentences"
+},
+{
+"ko": "가격표 붙여",
+"uz": "Narx yorlig'ini yopishtir",
+"cat": "sentences"
+},
+{
+"ko": "상한 거 골라서 버려",
+"uz": "Aynib qolganlarini ajratib tashla",
+"cat": "sentences"
+},
+{
+"ko": "손님한테 봉투 드려",
+"uz": "Mijozga paket ber",
+"cat": "sentences"
+},
+{
+"ko": "이따가 창고 정리해",
+"uz": "Keyinroq omborni tartibga keltir",
+"cat": "sentences"
+},
+{
+"ko": "오늘 배달 많아, 빨리 해",
+"uz": "Bugun yetkazish ko'p, tez qil",
+"cat": "sentences"
+},
+{
+"ko": "장갑 끼고 해",
+"uz": "Qo'lqop kiyib qil",
+"cat": "sentences"
+},
+{
+"ko": "여기 물 뿌리고 쓸어",
+"uz": "Bu yerga suv sepib, supur",
+"cat": "sentences"
+},
+{
+"ko": "바닥에 놓지 마",
+"uz": "Yerga qo'yma",
+"cat": "sentences"
+},
+{
+"ko": "그거 만지지 마",
+"uz": "Unga tegma",
+"cat": "sentences"
+},
+{
+"ko": "다 하면 쉬어",
+"uz": "Hammasini qilib bo'lsang, dam ol",
+"cat": "sentences"
+},
+{
+"ko": "내일 아침 일찍 와",
+"uz": "Ertaga ertalab erta kel",
+"cat": "sentences"
+},
+{
+"ko": "이 박스 저 트럭에 실어",
+"uz": "Bu qutini anavi yuk mashinasiga yukla",
+"cat": "sentences"
+},
+{
+"ko": "딸기 조심해, 눌리면 안 돼",
+"uz": "Qulupnayga ehtiyot bo'l, ezilmasin",
+"cat": "sentences"
+},
+{
+"ko": "돈 받고 거스름돈 줘",
+"uz": "Pulni olib, qaytimni ber",
+"cat": "sentences"
+},
+{
+"ko": "비닐 한 장 더 줘",
+"uz": "Yana bitta selofan paket ber",
+"cat": "sentences"
+},
+{
+"ko": "파 한 단 가져와",
+"uz": "Bir bog' ko'k piyoz olib kel",
+"cat": "sentences"
+},
+{
+"ko": "돼지고기 한 근 달아 봐",
+"uz": "Bir kin cho'chqa go'shtini tortib ko'r",
+"cat": "sentences"
+},
+{
+"ko": "여기",
+"uz": "shu yer (bu yer)",
+"cat": "places"
+},
+{
+"ko": "거기",
+"uz": "o'sha yer",
+"cat": "places"
+},
+{
+"ko": "저기",
+"uz": "ana u yer (uzoqda)",
+"cat": "places"
+},
+{
+"ko": "이쪽",
+"uz": "bu tomon",
+"cat": "places"
+},
+{
+"ko": "그쪽",
+"uz": "o'sha tomon",
+"cat": "places"
+},
+{
+"ko": "저쪽",
+"uz": "u tomon (narigi tomon)",
+"cat": "places"
+},
+{
+"ko": "안",
+"uz": "ichi (ichkari)",
+"cat": "places",
+"opp": "밖"
+},
+{
+"ko": "밖",
+"uz": "tashqari",
+"cat": "places"
+},
+{
+"ko": "위",
+"uz": "usti (tepa)",
+"cat": "places",
+"opp": "아래 / 밑"
+},
+{
+"ko": "아래 / 밑",
+"uz": "osti (past)",
+"cat": "places"
+},
+{
+"ko": "앞",
+"uz": "oldi",
+"cat": "places",
+"opp": "뒤"
+},
+{
+"ko": "뒤",
+"uz": "orqa",
+"cat": "places"
+},
+{
+"ko": "옆",
+"uz": "yoni",
+"cat": "places"
+},
+{
+"ko": "창고",
+"uz": "ombor (sklad)",
+"cat": "places"
+},
+{
+"ko": "차",
+"uz": "mashina",
+"cat": "places"
+},
+{
+"ko": "트럭",
+"uz": "yuk mashinasi",
+"cat": "places"
+},
+{
+"ko": "가게",
+"uz": "do'kon",
+"cat": "places"
+},
+{
+"ko": "가게 앞",
+"uz": "do'kon oldi",
+"cat": "places"
+},
+{
+"ko": "냉장고",
+"uz": "xolodilnik (sovutgich)",
+"cat": "places"
+},
+{
+"ko": "냉동고",
+"uz": "morozilnik (muzlatgich)",
+"cat": "places"
+},
+{
+"ko": "계산대",
+"uz": "kassa",
+"cat": "places"
+},
+{
+"ko": "쓰레기통",
+"uz": "axlat qutisi",
+"cat": "places"
+},
+{
+"ko": "진열대",
+"uz": "rasta (vitrina)",
+"cat": "places"
+},
+{
+"ko": "바닥",
+"uz": "pol (yer)",
+"cat": "places"
+},
+{
+"ko": "선반",
+"uz": "tokcha (polka)",
+"cat": "places"
+},
+{
+"ko": "입구",
+"uz": "kirish joyi",
+"cat": "places"
+},
+{
+"ko": "출구",
+"uz": "chiqish joyi",
+"cat": "places"
+},
+{
+"ko": "화장실",
+"uz": "hojatxona",
+"cat": "places"
+},
+{
+"ko": "시장",
+"uz": "bozor",
+"cat": "places"
+},
+{
+"ko": "주차장",
+"uz": "avtoturargoh",
+"cat": "places"
+},
+{
+"ko": "구석",
+"uz": "burchak",
+"cat": "places"
+},
+{
+"ko": "맨 위",
+"uz": "eng tepa",
+"cat": "places"
+},
+{
+"ko": "맨 아래",
+"uz": "eng past",
+"cat": "places"
+},
+{
+"ko": "-에서 (창고에서)",
+"uz": "…dan (ombordan)",
+"cat": "places"
+},
+{
+"ko": "-에 (냉장고에)",
+"uz": "…ga / …da (xolodilnikka)",
+"cat": "places"
+},
+{
+"ko": "-로 / -으로 (저쪽으로)",
+"uz": "…ga tomon (u tomonga)",
+"cat": "places"
+},
+{
+"ko": "-까지 (가게까지)",
+"uz": "…gacha (do'kongacha)",
+"cat": "places"
+},
+{
+"ko": "-한테 (손님한테)",
+"uz": "(odamga) …ga (mijozga)",
+"cat": "places"
+},
+{
+"ko": "박스 / 상자",
+"uz": "quti (karobka)",
+"cat": "items"
+},
+{
+"ko": "봉투",
+"uz": "paket (xalta)",
+"cat": "items",
+"g": "bag"
+},
+{
+"ko": "비닐봉지",
+"uz": "selofan paket",
+"cat": "items",
+"g": "bag"
+},
+{
+"ko": "카트",
+"uz": "aravacha (telejka)",
+"cat": "items",
+"g": "cart"
+},
+{
+"ko": "수레",
+"uz": "qo'l aravasi (tachka)",
+"cat": "items",
+"g": "cart"
+},
+{
+"ko": "바구니",
+"uz": "savat",
+"cat": "items"
+},
+{
+"ko": "얼음",
+"uz": "muz",
+"cat": "items"
+},
+{
+"ko": "물",
+"uz": "suv",
+"cat": "items"
+},
+{
+"ko": "칼",
+"uz": "pichoq",
+"cat": "items"
+},
+{
+"ko": "가위",
+"uz": "qaychi",
+"cat": "items"
+},
+{
+"ko": "테이프",
+"uz": "skotch (lenta)",
+"cat": "items"
+},
+{
+"ko": "저울",
+"uz": "tarozi",
+"cat": "items"
+},
+{
+"ko": "걸레",
+"uz": "latta (pol lattasi)",
+"cat": "items",
+"g": "rag"
+},
+{
+"ko": "행주",
+"uz": "stol lattasi",
+"cat": "items",
+"g": "rag"
+},
+{
+"ko": "빗자루",
+"uz": "supurgi",
+"cat": "items"
+},
+{
+"ko": "쓰레받기",
+"uz": "xokandoz",
+"cat": "items"
+},
+{
+"ko": "장갑",
+"uz": "qo'lqop",
+"cat": "items",
+"g": "glove"
+},
+{
+"ko": "고무장갑",
+"uz": "rezina qo'lqop",
+"cat": "items",
+"g": "glove"
+},
+{
+"ko": "앞치마",
+"uz": "fartuk",
+"cat": "items"
+},
+{
+"ko": "랩",
+"uz": "oziq-ovqat plyonkasi",
+"cat": "items"
+},
+{
+"ko": "고무줄",
+"uz": "rezinka",
+"cat": "items"
+},
+{
+"ko": "스티로폼",
+"uz": "penoplast",
+"cat": "items"
+},
+{
+"ko": "쟁반",
+"uz": "patnis",
+"cat": "items"
+},
+{
+"ko": "포대 / 자루",
+"uz": "qop",
+"cat": "items"
+},
+{
+"ko": "가격표",
+"uz": "narx yorlig'i",
+"cat": "items"
+},
+{
+"ko": "영수증",
+"uz": "chek",
+"cat": "items"
+},
+{
+"ko": "거스름돈",
+"uz": "qaytim",
+"cat": "items"
+},
+{
+"ko": "돈",
+"uz": "pul",
+"cat": "items"
+},
+{
+"ko": "현금",
+"uz": "naqd pul",
+"cat": "items"
+},
+{
+"ko": "카드",
+"uz": "karta",
+"cat": "items"
+},
+{
+"ko": "계산기",
+"uz": "kalkulyator",
+"cat": "items"
+},
+{
+"ko": "볼펜",
+"uz": "ruchka",
+"cat": "items"
+},
+{
+"ko": "매직",
+"uz": "marker",
+"cat": "items"
+},
+{
+"ko": "사다리",
+"uz": "narvon",
+"cat": "items"
+},
+{
+"ko": "호스",
+"uz": "shlang",
+"cat": "items"
+},
+{
+"ko": "양동이",
+"uz": "chelak",
+"cat": "items"
+},
+{
+"ko": "도마",
+"uz": "taxtakach (kesish taxtasi)",
+"cat": "items"
+},
+{
+"ko": "장화",
+"uz": "rezina etik",
+"cat": "items"
+},
+{
+"ko": "아이스박스",
+"uz": "muzli quti (sovutish qutisi)",
+"cat": "items"
+},
+{
+"ko": "쓰레기",
+"uz": "axlat",
+"cat": "items"
+},
+{
+"ko": "불",
+"uz": "chiroq (olov)",
+"cat": "items"
+},
+{
+"ko": "물건",
+"uz": "mol (narsa)",
+"cat": "items"
+},
+{
+"ko": "당근",
+"uz": "sabzi",
+"cat": "veg"
+},
+{
+"ko": "양파",
+"uz": "piyoz",
+"cat": "veg"
+},
+{
+"ko": "대파",
+"uz": "ko'k piyoz (yo'g'on, pa)",
+"cat": "veg",
+"g": "onion"
+},
+{
+"ko": "쪽파",
+"uz": "ingichka ko'k piyoz",
+"cat": "veg",
+"g": "onion"
+},
+{
+"ko": "마늘",
+"uz": "sarimsoq",
+"cat": "veg"
+},
+{
+"ko": "생강",
+"uz": "zanjabil (imbir)",
+"cat": "veg"
+},
+{
+"ko": "감자",
+"uz": "kartoshka",
+"cat": "veg"
+},
+{
+"ko": "고구마",
+"uz": "batat (shirin kartoshka)",
+"cat": "veg"
+},
+{
+"ko": "배추",
+"uz": "pekin karami",
+"cat": "veg",
+"g": "cabbage"
+},
+{
+"ko": "양배추",
+"uz": "karam (oq karam)",
+"cat": "veg",
+"g": "cabbage"
+},
+{
+"ko": "무",
+"uz": "oq turp (daykon)",
+"cat": "veg"
+},
+{
+"ko": "오이",
+"uz": "bodring",
+"cat": "veg"
+},
+{
+"ko": "호박",
+"uz": "qovoq",
+"cat": "veg",
+"g": "pumpkin"
+},
+{
+"ko": "애호박",
+"uz": "kabachok",
+"cat": "veg",
+"g": "pumpkin"
+},
+{
+"ko": "가지",
+"uz": "baqlajon",
+"cat": "veg"
+},
+{
+"ko": "토마토",
+"uz": "pomidor",
+"cat": "veg",
+"g": "tomato"
+},
+{
+"ko": "방울토마토",
+"uz": "cherri pomidor",
+"cat": "veg",
+"g": "tomato"
+},
+{
+"ko": "고추",
+"uz": "qalampir (achchiq)",
+"cat": "veg",
+"g": "chili"
+},
+{
+"ko": "청양고추",
+"uz": "juda achchiq qalampir (cheongyang)",
+"cat": "veg",
+"g": "chili"
+},
+{
+"ko": "피망",
+"uz": "bolgar qalampiri (yashil)",
+"cat": "veg",
+"g": "pepper"
+},
+{
+"ko": "파프리카",
+"uz": "paprika (rangli bolgar qalampiri)",
+"cat": "veg",
+"g": "pepper"
+},
+{
+"ko": "시금치",
+"uz": "ismaloq",
+"cat": "veg"
+},
+{
+"ko": "상추",
+"uz": "salat bargi",
+"cat": "veg"
+},
+{
+"ko": "양상추",
+"uz": "aysberg salati",
+"cat": "veg"
+},
+{
+"ko": "깻잎",
+"uz": "perilla bargi (kunjut bargi)",
+"cat": "veg"
+},
+{
+"ko": "콩나물",
+"uz": "soya maysasi",
+"cat": "veg",
+"g": "sprout"
+},
+{
+"ko": "숙주",
+"uz": "mosh maysasi",
+"cat": "veg",
+"g": "sprout"
+},
+{
+"ko": "버섯",
+"uz": "qo'ziqorin",
+"cat": "veg",
+"g": "mush"
+},
+{
+"ko": "표고버섯",
+"uz": "shiitake qo'ziqorini",
+"cat": "veg",
+"g": "mush"
+},
+{
+"ko": "팽이버섯",
+"uz": "enoki qo'ziqorini (ingichka oq)",
+"cat": "veg",
+"g": "mush"
+},
+{
+"ko": "새송이버섯",
+"uz": "eringi qo'ziqorini (qirol qo'ziqorin)",
+"cat": "veg",
+"g": "mush"
+},
+{
+"ko": "양송이버섯",
+"uz": "shampinyon",
+"cat": "veg",
+"g": "mush"
+},
+{
+"ko": "브로콜리",
+"uz": "brokkoli",
+"cat": "veg"
+},
+{
+"ko": "옥수수",
+"uz": "makkajo'xori",
+"cat": "veg"
+},
+{
+"ko": "연근",
+"uz": "lotos ildizi",
+"cat": "veg"
+},
+{
+"ko": "우엉",
+"uz": "lopux ildizi (qarqidon)",
+"cat": "veg"
+},
+{
+"ko": "미나리",
+"uz": "minari (suv ko'kati)",
+"cat": "veg"
+},
+{
+"ko": "부추",
+"uz": "jusay (sarimsoqpiyoz ko'kati)",
+"cat": "veg"
+},
+{
+"ko": "셀러리",
+"uz": "selderey",
+"cat": "veg"
+},
+{
+"ko": "비트",
+"uz": "lavlagi",
+"cat": "veg"
+},
+{
+"ko": "고수",
+"uz": "kashnich (kinza)",
+"cat": "veg"
+},
+{
+"ko": "사과",
+"uz": "olma",
+"cat": "fruit"
+},
+{
+"ko": "배",
+"uz": "nok (koreys nok)",
+"cat": "fruit"
+},
+{
+"ko": "귤",
+"uz": "mandarin",
+"cat": "fruit",
+"g": "citrus"
+},
+{
+"ko": "오렌지",
+"uz": "apelsin",
+"cat": "fruit",
+"g": "citrus"
+},
+{
+"ko": "한라봉",
+"uz": "hallabong (katta mandarin)",
+"cat": "fruit",
+"g": "citrus"
+},
+{
+"ko": "바나나",
+"uz": "banan",
+"cat": "fruit"
+},
+{
+"ko": "포도",
+"uz": "uzum",
+"cat": "fruit",
+"g": "grape"
+},
+{
+"ko": "청포도",
+"uz": "yashil uzum",
+"cat": "fruit",
+"g": "grape"
+},
+{
+"ko": "딸기",
+"uz": "qulupnay",
+"cat": "fruit"
+},
+{
+"ko": "수박",
+"uz": "tarvuz",
+"cat": "fruit"
+},
+{
+"ko": "참외",
+"uz": "chame (sariq koreys qovuni)",
+"cat": "fruit",
+"g": "melon"
+},
+{
+"ko": "멜론",
+"uz": "qovun (melon)",
+"cat": "fruit",
+"g": "melon"
+},
+{
+"ko": "복숭아",
+"uz": "shaftoli",
+"cat": "fruit"
+},
+{
+"ko": "감",
+"uz": "xurmo",
+"cat": "fruit",
+"g": "persimmon"
+},
+{
+"ko": "곶감",
+"uz": "quritilgan xurmo",
+"cat": "fruit",
+"g": "persimmon"
+},
+{
+"ko": "레몬",
+"uz": "limon",
+"cat": "fruit"
+},
+{
+"ko": "키위",
+"uz": "kivi",
+"cat": "fruit"
+},
+{
+"ko": "망고",
+"uz": "mango",
+"cat": "fruit"
+},
+{
+"ko": "파인애플",
+"uz": "ananas",
+"cat": "fruit"
+},
+{
+"ko": "체리",
+"uz": "gilos",
+"cat": "fruit"
+},
+{
+"ko": "블루베리",
+"uz": "chernika (blueberry)",
+"cat": "fruit"
+},
+{
+"ko": "자두",
+"uz": "olxo'ri",
+"cat": "fruit"
+},
+{
+"ko": "대추",
+"uz": "chilonjiyda",
+"cat": "fruit"
+},
+{
+"ko": "밤",
+"uz": "kashtan",
+"cat": "fruit"
+},
+{
+"ko": "석류",
+"uz": "anor",
+"cat": "fruit"
+},
+{
+"ko": "살구",
+"uz": "o'rik",
+"cat": "fruit"
+},
+{
+"ko": "무화과",
+"uz": "anjir",
+"cat": "fruit"
+},
+{
+"ko": "아보카도",
+"uz": "avokado",
+"cat": "fruit"
+},
+{
+"ko": "자몽",
+"uz": "greypfrut",
+"cat": "fruit"
+},
+{
+"ko": "쌀",
+"uz": "guruch",
+"cat": "grains",
+"g": "rice"
+},
+{
+"ko": "현미",
+"uz": "qo'ng'ir guruch",
+"cat": "grains",
+"g": "rice"
+},
+{
+"ko": "찹쌀",
+"uz": "yopishqoq guruch",
+"cat": "grains",
+"g": "rice"
+},
+{
+"ko": "보리",
+"uz": "arpa",
+"cat": "grains"
+},
+{
+"ko": "콩",
+"uz": "soya (dukkakli don)",
+"cat": "grains",
+"g": "bean"
+},
+{
+"ko": "검은콩",
+"uz": "qora soya",
+"cat": "grains",
+"g": "bean"
+},
+{
+"ko": "팥",
+"uz": "qizil loviya (adzuki)",
+"cat": "grains",
+"g": "bean"
+},
+{
+"ko": "녹두",
+"uz": "mosh",
+"cat": "grains"
+},
+{
+"ko": "밀가루",
+"uz": "un (bug'doy uni)",
+"cat": "grains"
+},
+{
+"ko": "깨",
+"uz": "kunjut",
+"cat": "grains"
+},
+{
+"ko": "땅콩",
+"uz": "yeryong'oq",
+"cat": "grains"
+},
+{
+"ko": "호두",
+"uz": "yong'oq",
+"cat": "grains"
+},
+{
+"ko": "잣",
+"uz": "qarag'ay yong'og'i (kedr yong'og'i)",
+"cat": "grains"
+},
+{
+"ko": "아몬드",
+"uz": "bodom",
+"cat": "grains"
+},
+{
+"ko": "귀리",
+"uz": "suli",
+"cat": "grains"
+},
+{
+"ko": "메밀",
+"uz": "grechka",
+"cat": "grains"
+},
+{
+"ko": "건포도",
+"uz": "mayiz",
+"cat": "grains"
+},
+{
+"ko": "잡곡",
+"uz": "aralash don",
+"cat": "grains"
+},
+{
+"ko": "고기",
+"uz": "go'sht",
+"cat": "meat"
+},
+{
+"ko": "소고기",
+"uz": "mol go'shti",
+"cat": "meat"
+},
+{
+"ko": "돼지고기",
+"uz": "cho'chqa go'shti",
+"cat": "meat"
+},
+{
+"ko": "닭고기",
+"uz": "tovuq go'shti",
+"cat": "meat"
+},
+{
+"ko": "양고기",
+"uz": "qo'y go'shti",
+"cat": "meat"
+},
+{
+"ko": "오리고기",
+"uz": "o'rdak go'shti",
+"cat": "meat"
+},
+{
+"ko": "삼겹살",
+"uz": "cho'chqa qorin go'shti (samgyopsal)",
+"cat": "meat"
+},
+{
+"ko": "목살",
+"uz": "cho'chqa bo'yin go'shti",
+"cat": "meat"
+},
+{
+"ko": "갈비",
+"uz": "qovurg'a go'shti",
+"cat": "meat"
+},
+{
+"ko": "다진 고기",
+"uz": "qiyma",
+"cat": "meat"
+},
+{
+"ko": "등심",
+"uz": "orqa lahm go'shti",
+"cat": "meat"
+},
+{
+"ko": "닭다리",
+"uz": "tovuq soni",
+"cat": "meat"
+},
+{
+"ko": "닭가슴살",
+"uz": "tovuq to'sh go'shti",
+"cat": "meat"
+},
+{
+"ko": "닭날개",
+"uz": "tovuq qanoti",
+"cat": "meat"
+},
+{
+"ko": "계란 / 달걀",
+"uz": "tuxum",
+"cat": "meat"
+},
+{
+"ko": "메추리알",
+"uz": "bedana tuxumi",
+"cat": "meat"
+},
+{
+"ko": "소시지",
+"uz": "sosiska",
+"cat": "meat"
+},
+{
+"ko": "햄",
+"uz": "vetchina",
+"cat": "meat"
+},
+{
+"ko": "생선",
+"uz": "baliq",
+"cat": "fish"
+},
+{
+"ko": "고등어",
+"uz": "skumbriya",
+"cat": "fish"
+},
+{
+"ko": "갈치",
+"uz": "qilichbaliq (hairtail)",
+"cat": "fish"
+},
+{
+"ko": "연어",
+"uz": "losos (qizil baliq)",
+"cat": "fish"
+},
+{
+"ko": "참치",
+"uz": "tunets",
+"cat": "fish"
+},
+{
+"ko": "명태",
+"uz": "minta baliq",
+"cat": "fish"
+},
+{
+"ko": "조기",
+"uz": "sariq kroker baliq",
+"cat": "fish"
+},
+{
+"ko": "꽁치",
+"uz": "sayra baliq",
+"cat": "fish"
+},
+{
+"ko": "장어",
+"uz": "ilonbaliq (ugor)",
+"cat": "fish"
+},
+{
+"ko": "멸치",
+"uz": "xamsa (mayda baliq)",
+"cat": "fish"
+},
+{
+"ko": "오징어",
+"uz": "kalmar",
+"cat": "fish"
+},
+{
+"ko": "낙지",
+"uz": "kichik sakkizoyoq",
+"cat": "fish",
+"g": "octo"
+},
+{
+"ko": "문어",
+"uz": "katta sakkizoyoq",
+"cat": "fish",
+"g": "octo"
+},
+{
+"ko": "새우",
+"uz": "krevetka",
+"cat": "fish"
+},
+{
+"ko": "게",
+"uz": "qisqichbaqa (krab)",
+"cat": "fish",
+"g": "crab"
+},
+{
+"ko": "꽃게",
+"uz": "dog'li krab (kotge)",
+"cat": "fish",
+"g": "crab"
+},
+{
+"ko": "조개",
+"uz": "chig'anoq (mollyuska)",
+"cat": "fish"
+},
+{
+"ko": "굴",
+"uz": "ustritsa",
+"cat": "fish"
+},
+{
+"ko": "홍합",
+"uz": "midiya",
+"cat": "fish"
+},
+{
+"ko": "전복",
+"uz": "abalon (dengiz chig'anog'i)",
+"cat": "fish"
+},
+{
+"ko": "김",
+"uz": "quritilgan dengiz o'ti (nori)",
+"cat": "fish",
+"g": "weed"
+},
+{
+"ko": "미역",
+"uz": "dengiz karami (miyok)",
+"cat": "fish",
+"g": "weed"
+},
+{
+"ko": "다시마",
+"uz": "laminariya (kelp)",
+"cat": "fish",
+"g": "weed"
+},
+{
+"ko": "어묵",
+"uz": "baliq keki (odeng)",
+"cat": "fish"
+},
+{
+"ko": "소금",
+"uz": "tuz",
+"cat": "other"
+},
+{
+"ko": "설탕",
+"uz": "shakar",
+"cat": "other"
+},
+{
+"ko": "후추",
+"uz": "qora murch",
+"cat": "other"
+},
+{
+"ko": "간장",
+"uz": "soya sousi",
+"cat": "other"
+},
+{
+"ko": "된장",
+"uz": "soya pastasi (tvenjang)",
+"cat": "other"
+},
+{
+"ko": "고추장",
+"uz": "achchiq qalampir pastasi (kochujang)",
+"cat": "other"
+},
+{
+"ko": "고춧가루",
+"uz": "qizil qalampir kukuni",
+"cat": "other"
+},
+{
+"ko": "참기름",
+"uz": "kunjut yog'i",
+"cat": "other",
+"g": "oil"
+},
+{
+"ko": "들기름",
+"uz": "perilla yog'i",
+"cat": "other",
+"g": "oil"
+},
+{
+"ko": "식용유",
+"uz": "o'simlik yog'i",
+"cat": "other",
+"g": "oil"
+},
+{
+"ko": "식초",
+"uz": "sirka",
+"cat": "other"
+},
+{
+"ko": "두부",
+"uz": "tofu (soya pishlog'i)",
+"cat": "other"
+},
+{
+"ko": "김치",
+"uz": "kimchi (achchiq tuzlangan karam)",
+"cat": "other",
+"g": "kimchi"
+},
+{
+"ko": "깍두기",
+"uz": "turp kimchisi",
+"cat": "other",
+"g": "kimchi"
+},
+{
+"ko": "떡",
+"uz": "ttok (guruch keki)",
+"cat": "other"
+},
+{
+"ko": "우유",
+"uz": "sut",
+"cat": "other"
+},
+{
+"ko": "치즈",
+"uz": "pishloq",
+"cat": "other"
+},
+{
+"ko": "버터",
+"uz": "sariyog'",
+"cat": "other"
+},
+{
+"ko": "요구르트",
+"uz": "yogurt",
+"cat": "other"
+},
+{
+"ko": "빵",
+"uz": "non",
+"cat": "other"
+},
+{
+"ko": "라면",
+"uz": "ramen (tez tayyor lapsha)",
+"cat": "other",
+"g": "noodle"
+},
+{
+"ko": "국수",
+"uz": "lapsha (ugra)",
+"cat": "other",
+"g": "noodle"
+},
+{
+"ko": "당면",
+"uz": "funchoza",
+"cat": "other",
+"g": "noodle"
+},
+{
+"ko": "만두",
+"uz": "chuchvara (manti)",
+"cat": "other"
+},
+{
+"ko": "꿀",
+"uz": "asal",
+"cat": "other"
+},
+{
+"ko": "잼",
+"uz": "murabbo",
+"cat": "other"
+},
+{
+"ko": "커피",
+"uz": "qahva",
+"cat": "other"
+},
+{
+"ko": "녹차",
+"uz": "ko'k choy",
+"cat": "other"
+},
+{
+"ko": "음료수",
+"uz": "ichimlik",
+"cat": "other"
+},
+{
+"ko": "생수",
+"uz": "ichimlik suvi (butilkada)",
+"cat": "other"
+},
+{
+"ko": "과자",
+"uz": "pechenye / chips",
+"cat": "other"
+},
+{
+"ko": "사탕",
+"uz": "konfet",
+"cat": "other"
+},
+{
+"ko": "마요네즈",
+"uz": "mayonez",
+"cat": "other"
+},
+{
+"ko": "케첩",
+"uz": "ketchup",
+"cat": "other"
+},
+{
+"ko": "밥",
+"uz": "pishgan guruch (ovqat)",
+"cat": "other"
+},
+{
+"ko": "빨간색 / 빨강",
+"uz": "qizil",
+"cat": "colors",
+"g": "red"
+},
+{
+"ko": "주황색",
+"uz": "to'q sariq (apelsin rang)",
+"cat": "colors",
+"g": "orange"
+},
+{
+"ko": "노란색 / 노랑",
+"uz": "sariq",
+"cat": "colors",
+"g": "yellow"
+},
+{
+"ko": "초록색 / 초록",
+"uz": "yashil",
+"cat": "colors",
+"g": "green"
+},
+{
+"ko": "파란색 / 파랑",
+"uz": "ko'k",
+"cat": "colors",
+"g": "blue"
+},
+{
+"ko": "남색",
+"uz": "to'q ko'k",
+"cat": "colors",
+"g": "blue2"
+},
+{
+"ko": "보라색",
+"uz": "binafsha",
+"cat": "colors",
+"g": "purple"
+},
+{
+"ko": "분홍색",
+"uz": "pushti",
+"cat": "colors"
+},
+{
+"ko": "하얀색 / 흰색",
+"uz": "oq",
+"cat": "colors",
+"g": "white"
+},
+{
+"ko": "검은색 / 검정",
+"uz": "qora",
+"cat": "colors",
+"g": "black"
+},
+{
+"ko": "회색",
+"uz": "kulrang",
+"cat": "colors"
+},
+{
+"ko": "갈색",
+"uz": "jigarrang",
+"cat": "colors"
+},
+{
+"ko": "베이지색",
+"uz": "bej",
+"cat": "colors"
+},
+{
+"ko": "금색",
+"uz": "tilla rang (oltin)",
+"cat": "colors"
+},
+{
+"ko": "은색",
+"uz": "kumush rang",
+"cat": "colors"
+},
+{
+"ko": "하늘색",
+"uz": "havorang (och ko'k)",
+"cat": "colors",
+"g": "blue3"
+},
+{
+"ko": "연두색",
+"uz": "och yashil",
+"cat": "colors",
+"g": "green2"
+},
+{
+"ko": "빨간",
+"uz": "qizil … (otdan oldin: 빨간 사과)",
+"cat": "colors",
+"g": "red"
+},
+{
+"ko": "노란",
+"uz": "sariq … (otdan oldin)",
+"cat": "colors",
+"g": "yellow"
+},
+{
+"ko": "파란",
+"uz": "ko'k … (otdan oldin)",
+"cat": "colors",
+"g": "blue"
+},
+{
+"ko": "하얀 / 흰",
+"uz": "oq … (otdan oldin)",
+"cat": "colors",
+"g": "white"
+},
+{
+"ko": "검은",
+"uz": "qora … (otdan oldin)",
+"cat": "colors",
+"g": "black"
+},
+{
+"ko": "빨간 고추",
+"uz": "qizil qalampir",
+"cat": "colors"
+},
+{
+"ko": "노란 바나나",
+"uz": "sariq banan",
+"cat": "colors"
+},
+{
+"ko": "초록 사과",
+"uz": "yashil olma",
+"cat": "colors"
+},
+{
+"ko": "빨간 사과",
+"uz": "qizil olma",
+"cat": "colors"
+},
+{
+"ko": "하얀 무",
+"uz": "oq turp",
+"cat": "colors"
+},
+{
+"ko": "보라색 가지",
+"uz": "binafsha baqlajon",
+"cat": "colors"
+},
+{
+"ko": "주황색 당근",
+"uz": "to'q sariq sabzi",
+"cat": "colors"
+},
+{
+"ko": "노란 참외",
+"uz": "sariq chame (koreys qovuni)",
+"cat": "colors"
+},
+{
+"ko": "하나",
+"uz": "1 — bir (sanash: 하나, 둘…)",
+"cat": "numbers",
+"n": 1,
+"grp": "native"
+},
+{
+"ko": "둘",
+"uz": "2 — ikki (sanash: 하나, 둘…)",
+"cat": "numbers",
+"n": 2,
+"grp": "native"
+},
+{
+"ko": "셋",
+"uz": "3 — uch (sanash: 하나, 둘…)",
+"cat": "numbers",
+"n": 3,
+"grp": "native"
+},
+{
+"ko": "넷",
+"uz": "4 — to'rt (sanash: 하나, 둘…)",
+"cat": "numbers",
+"n": 4,
+"grp": "native"
+},
+{
+"ko": "다섯",
+"uz": "5 — besh (sanash: 하나, 둘…)",
+"cat": "numbers",
+"n": 5,
+"grp": "native"
+},
+{
+"ko": "여섯",
+"uz": "6 — olti (sanash: 하나, 둘…)",
+"cat": "numbers",
+"n": 6,
+"grp": "native"
+},
+{
+"ko": "일곱",
+"uz": "7 — yetti (sanash: 하나, 둘…)",
+"cat": "numbers",
+"n": 7,
+"grp": "native"
+},
+{
+"ko": "여덟",
+"uz": "8 — sakkiz (sanash: 하나, 둘…)",
+"cat": "numbers",
+"n": 8,
+"grp": "native"
+},
+{
+"ko": "아홉",
+"uz": "9 — to'qqiz (sanash: 하나, 둘…)",
+"cat": "numbers",
+"n": 9,
+"grp": "native"
+},
+{
+"ko": "열",
+"uz": "10 — o'n (sanash: 하나, 둘…)",
+"cat": "numbers",
+"n": 10,
+"grp": "native"
+},
+{
+"ko": "일",
+"uz": "1 — bir (pul, kilo: 일, 이…)",
+"cat": "numbers",
+"n": 1,
+"grp": "sino"
+},
+{
+"ko": "이",
+"uz": "2 — ikki (pul, kilo: 일, 이…)",
+"cat": "numbers",
+"n": 2,
+"grp": "sino"
+},
+{
+"ko": "삼",
+"uz": "3 — uch (pul, kilo: 일, 이…)",
+"cat": "numbers",
+"n": 3,
+"grp": "sino"
+},
+{
+"ko": "사",
+"uz": "4 — to'rt (pul, kilo: 일, 이…)",
+"cat": "numbers",
+"n": 4,
+"grp": "sino"
+},
+{
+"ko": "오",
+"uz": "5 — besh (pul, kilo: 일, 이…)",
+"cat": "numbers",
+"n": 5,
+"grp": "sino"
+},
+{
+"ko": "육",
+"uz": "6 — olti (pul, kilo: 일, 이…)",
+"cat": "numbers",
+"n": 6,
+"grp": "sino"
+},
+{
+"ko": "칠",
+"uz": "7 — yetti (pul, kilo: 일, 이…)",
+"cat": "numbers",
+"n": 7,
+"grp": "sino"
+},
+{
+"ko": "팔",
+"uz": "8 — sakkiz (pul, kilo: 일, 이…)",
+"cat": "numbers",
+"n": 8,
+"grp": "sino"
+},
+{
+"ko": "구",
+"uz": "9 — to'qqiz (pul, kilo: 일, 이…)",
+"cat": "numbers",
+"n": 9,
+"grp": "sino"
+},
+{
+"ko": "십",
+"uz": "10 — o'n (pul, kilo: 일, 이…)",
+"cat": "numbers",
+"n": 10,
+"grp": "sino"
+},
+{
+"ko": "백",
+"uz": "100 — yuz",
+"cat": "numbers",
+"n": 100,
+"grp": "big"
+},
+{
+"ko": "천",
+"uz": "1 000 — ming",
+"cat": "numbers",
+"n": 1000,
+"grp": "big"
+},
+{
+"ko": "만",
+"uz": "10 000 — o'n ming",
+"cat": "numbers",
+"n": 10000,
+"grp": "big"
+},
+{
+"ko": "천 원",
+"uz": "1 000 von",
+"cat": "numbers",
+"n": 1000,
+"grp": "price"
+},
+{
+"ko": "천오백 원",
+"uz": "1 500 von",
+"cat": "numbers",
+"n": 1500,
+"grp": "price"
+},
+{
+"ko": "이천 원",
+"uz": "2 000 von",
+"cat": "numbers",
+"n": 2000,
+"grp": "price"
+},
+{
+"ko": "삼천 원",
+"uz": "3 000 von",
+"cat": "numbers",
+"n": 3000,
+"grp": "price"
+},
+{
+"ko": "오천 원",
+"uz": "5 000 von",
+"cat": "numbers",
+"n": 5000,
+"grp": "price"
+},
+{
+"ko": "칠천 원",
+"uz": "7 000 von",
+"cat": "numbers",
+"n": 7000,
+"grp": "price"
+},
+{
+"ko": "구천 원",
+"uz": "9 000 von",
+"cat": "numbers",
+"n": 9000,
+"grp": "price"
+},
+{
+"ko": "만 원",
+"uz": "10 000 von",
+"cat": "numbers",
+"n": 10000,
+"grp": "price"
+},
+{
+"ko": "만 오천 원",
+"uz": "15 000 von",
+"cat": "numbers",
+"n": 15000,
+"grp": "price"
+},
+{
+"ko": "이만 원",
+"uz": "20 000 von",
+"cat": "numbers",
+"n": 20000,
+"grp": "price"
+},
+{
+"ko": "삼만 원",
+"uz": "30 000 von",
+"cat": "numbers",
+"n": 30000,
+"grp": "price"
+},
+{
+"ko": "오만 원",
+"uz": "50 000 von",
+"cat": "numbers",
+"n": 50000,
+"grp": "price"
+},
+{
+"ko": "한 개",
+"uz": "bir dona",
+"cat": "numbers"
+},
+{
+"ko": "한 봉지",
+"uz": "bir paket",
+"cat": "numbers"
+},
+{
+"ko": "한 박스",
+"uz": "bir quti",
+"cat": "numbers"
+},
+{
+"ko": "한 묶음",
+"uz": "bir bog'lam",
+"cat": "numbers"
+},
+{
+"ko": "한 단",
+"uz": "bir bog' (ko'kat, piyoz)",
+"cat": "numbers"
+},
+{
+"ko": "한 근",
+"uz": "bir kin (go'sht 600 g, sabzavot 375 g)",
+"cat": "numbers"
+},
+{
+"ko": "1 킬로",
+"uz": "bir kilo",
+"cat": "numbers"
+},
+{
+"ko": "100 그램",
+"uz": "100 gramm",
+"cat": "numbers"
+},
+{
+"ko": "한 판",
+"uz": "bir lotok (30 ta tuxum)",
+"cat": "numbers"
+},
+{
+"ko": "한 포기",
+"uz": "bir bosh (karam)",
+"cat": "numbers"
+},
+{
+"ko": "한 마리",
+"uz": "bir dona (baliq, hayvon)",
+"cat": "numbers"
+},
+{
+"ko": "반",
+"uz": "yarim",
+"cat": "numbers"
+},
+{
+"ko": "네, 알겠습니다",
+"uz": "Ha, tushundim",
+"cat": "replies"
+},
+{
+"ko": "지금 할게요",
+"uz": "Hozir qilaman",
+"cat": "replies"
+},
+{
+"ko": "다 했어요",
+"uz": "Hammasini qildim",
+"cat": "replies"
+},
+{
+"ko": "어디에 놔요?",
+"uz": "Qayerga qo'yay?",
+"cat": "replies"
+},
+{
+"ko": "어디에 있어요?",
+"uz": "Qayerda?",
+"cat": "replies"
+},
+{
+"ko": "몇 개요?",
+"uz": "Nechta?",
+"cat": "replies"
+},
+{
+"ko": "이거요?",
+"uz": "Mana shumi?",
+"cat": "replies"
+},
+{
+"ko": "다시 한번 말해 주세요",
+"uz": "Iltimos, yana bir marta ayting",
+"cat": "replies"
+},
+{
+"ko": "천천히 말해 주세요",
+"uz": "Iltimos, sekinroq gapiring",
+"cat": "replies"
+},
+{
+"ko": "잘 모르겠어요",
+"uz": "Yaxshi tushunmadim (bilmayman)",
+"cat": "replies"
+},
+{
+"ko": "보여 주세요",
+"uz": "Ko'rsatib bering",
+"cat": "replies"
+},
+{
+"ko": "잠깐만요",
+"uz": "Bir daqiqa",
+"cat": "replies"
+},
+{
+"ko": "어떻게 해요?",
+"uz": "Qanday qilaman?",
+"cat": "replies"
+},
+{
+"ko": "이렇게 하면 돼요?",
+"uz": "Shunday qilsam bo'ladimi?",
+"cat": "replies"
+},
+{
+"ko": "아직 안 했어요",
+"uz": "Hali qilmadim",
+"cat": "replies"
+},
+{
+"ko": "죄송합니다",
+"uz": "Kechirasiz (uzr)",
+"cat": "replies"
+},
+{
+"ko": "감사합니다",
+"uz": "Rahmat",
+"cat": "replies"
+},
+{
+"ko": "얼마예요?",
+"uz": "Necha pul?",
+"cat": "replies"
+},
+{
+"ko": "어서 오세요",
+"uz": "Xush kelibsiz",
+"cat": "replies"
+},
+{
+"ko": "안녕히 가세요",
+"uz": "Xayr (yaxshi boring)",
+"cat": "replies"
+},
+{
+"ko": "화장실 가도 돼요?",
+"uz": "Hojatxonaga borsam bo'ladimi?",
+"cat": "replies"
+},
+{
+"ko": "몇 시에 끝나요?",
+"uz": "Soat nechada tugaydi?",
+"cat": "replies"
+},
+{
+"ko": "내일 몇 시에 와요?",
+"uz": "Ertaga soat nechada kelay?",
+"cat": "replies"
+},
+{
+"ko": "도와드릴까요?",
+"uz": "Yordam beraymi?",
+"cat": "replies"
+},
+{
+"ko": "봉투 필요하세요?",
+"uz": "Paket kerakmi?",
+"cat": "replies"
+},
+{
+"ko": "다 팔렸어요",
+"uz": "Hammasi sotildi",
+"cat": "replies"
+},
+{
+"ko": "없어요",
+"uz": "Yo'q",
+"cat": "replies"
+}
+]
+}

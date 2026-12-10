@@ -44,3 +44,8 @@ button:disabled{opacity:.5}
 .feedback .sub{display:block;font-size:14px;font-weight:400;color:#4d5d55;margin-top:4px}
 .feedback.ok{background:#dff5e7;color:#1e7244}
 .feedback.bad{background:#fde3e3;color:#b02e2e}
+.tabs{margin-bottom:14px}
+.tabs .chip{font-weight:600}
+.say{border:none;background:none;padding:0 4px;font-size:22px;vertical-align:middle;cursor:pointer}
+.say.big{font-size:72px;display:block;margin:0 auto}
+.feedback .say{font-size:18px}

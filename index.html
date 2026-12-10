@@ -10,11 +10,12 @@
 <body>
 <main id="app">
   <section id="start" class="card">
-    <h1>한국어 퀴즈</h1>
+    <div id="sets" class="chips tabs"></div>
+    <h1 id="title">한국어 퀴즈</h1>
     <p class="muted" id="summary"></p>
-    <label class="label">Topics</label>
+    <label class="label" id="lblTopics">Topics</label>
     <div id="cats" class="chips"></div>
-    <label class="label">Questions</label>
+    <label class="label" id="lblCount">Questions</label>
     <div id="counts" class="chips"></div>
     <button id="startBtn" class="primary">Start</button>
   </section>
@@ -33,7 +34,7 @@
   </section>
 
   <section id="result" class="card hidden">
-    <h2>Result</h2>
+    <h2 id="resultTitle">Result</h2>
     <div id="final" class="final"></div>
     <div class="row">
       <button id="retryBtn" class="primary">Retry (new variants)</button>
