@@ -49,3 +49,35 @@ button:disabled{opacity:.5}
 .say{border:none;background:none;padding:0 4px;font-size:22px;vertical-align:middle;cursor:pointer}
 .say.big{font-size:72px;display:block;margin:0 auto}
 .feedback .say{font-size:18px}
+/* learning mode */
+.modes{margin:4px 0 8px}
+.modes .chip{font-weight:600}
+.overall{background:#f3f8f5;border-radius:14px;padding:12px 14px;margin-top:10px}
+.overall-num{font-size:15px}
+.overall-num b{color:#2f7d5b}
+.pbar{height:8px;background:#e3ece7;border-radius:4px;overflow:hidden;margin-top:6px}
+.pbar div{height:100%;background:#2f9d5f;transition:width .3s}
+.glist{display:grid;gap:8px}
+.group{text-align:left;color:#1d2b24;border-color:#d9e5de;padding:10px 14px;font-weight:500}
+.group.next{border-color:#2f7d5b;border-width:3px;background:#f3faf6}
+.group.done{background:#f3faf6}
+.group.locked{opacity:.7}
+.g-head{display:flex;justify-content:space-between;align-items:center;font-size:15px}
+.g-range{color:#6b7c73;font-size:13px;font-weight:400}
+.g-status{font-size:12px;color:#6b7c73}
+.group.next .g-status{color:#2f7d5b;font-weight:700}
+.g-topic{font-size:13px;color:#4d5d55;margin-top:2px}
+.g-count{font-size:12px;color:#6b7c73;text-align:right;margin-top:2px}
+.hard{font-size:15px;display:grid;gap:4px;margin-bottom:8px}
+.hard .bad{color:#c03535;font-size:13px}
+button.secondary{width:100%}
+button.danger{border-color:#d64545;color:#c03535}
+.modal button.danger{background:#d64545;color:#fff}
+.feedback .counter{font-weight:600;color:#1d2b24}
+.dots{letter-spacing:2px;color:#2f9d5f}
+.note{text-align:center;font-weight:600;color:#2f7d5b;margin:0 0 8px}
+.quit{border:none;background:none;padding:0 6px 0 0;font-size:16px;color:#6b7c73}
+.toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:#1e7244;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;font-size:17px;box-shadow:0 6px 20px rgba(0,0,0,.2);z-index:20}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:20px;z-index:30}
+.modal-box{background:#fff;border-radius:16px;padding:20px;max-width:400px;width:100%}
+.modal-box p{margin:0 0 6px;font-size:16px}

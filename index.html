@@ -13,16 +13,21 @@
     <div id="sets" class="chips tabs"></div>
     <h1 id="title">한국어 퀴즈</h1>
     <p class="muted" id="summary"></p>
+    <div id="modes" class="chips modes hidden"></div>
+    <div id="learnPanel" class="hidden"></div>
+    <div id="freePanel">
     <label class="label" id="lblTopics">Topics</label>
     <div id="cats" class="chips"></div>
     <label class="label" id="lblCount">Questions</label>
     <div id="counts" class="chips"></div>
     <button id="startBtn" class="primary">Start</button>
+    </div>
+    <input type="file" id="importFile" accept="application/json,.json" class="hidden">
   </section>
 
   <section id="quiz" class="card hidden">
     <div class="top">
-      <span id="progress"></span>
+      <span><button id="quitBtn" class="quit" aria-label="close">✕</button> <span id="progress"></span></span>
       <span id="score"></span>
     </div>
     <div class="bar"><div id="barFill"></div></div>
@@ -35,8 +40,10 @@
 
   <section id="result" class="card hidden">
     <h2 id="resultTitle">Result</h2>
+    <p id="resultNote" class="note"></p>
     <div id="final" class="final"></div>
-    <div class="row">
+    <div id="learnActions" class="row hidden"></div>
+    <div id="freeActions" class="row">
       <button id="retryBtn" class="primary">Retry (new variants)</button>
       <button id="retryWrongBtn">Retry only mistakes</button>
     </div>
@@ -44,6 +51,11 @@
     <div id="review"></div>
   </section>
 </main>
+<div id="toast" class="toast hidden" role="status"></div>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-box"><p id="modalText"></p><div class="row"><button id="modalOk" class="danger"></button><button id="modalCancel"></button></div></div>
+</div>
+<script src="learn.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

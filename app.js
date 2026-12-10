@@ -8,7 +8,7 @@ const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 // Quiz sets: each is a JSON file with {categories, words}. Selected via ?set=<key>.
 const SETS = {
   textbook: { file: "words.json", tab: "📘 Darslik (4·6·8과)", lang: "en" },
-  market: { file: "market.json", tab: "🛒 Bozor ishi", lang: "uz" },
+  market: { file: "market.json", tab: "🛒 Bozor ishi", lang: "uz", track: true },
 };
 const TEXT = {
   en: {
@@ -29,6 +29,18 @@ const TEXT = {
     opposite: "Teskarisini tanlang", listen: "Tinglang va ma'nosini tanlang", oppOf: (w) => `“${w.uz}” — teskarisi?`,
     digitSub: (w) => ({ native: "sanash: 하나, 둘…", sino: "pul, kilo: 일, 이…", price: "narx", big: "" }[w.grp] || ""),
     tapListen: "Yana eshitish uchun bosing", polite: "odobli",
+    modeLearn: "📚 O'rganish", modeFree: "🎲 Erkin test",
+    learnSummary: (n) => `Guruhma-guruh o'rganing. So'zni ${n} marta to'g'ri topsangiz — o'rganildi. Xato javob hisobni 1 taga kamaytiradi.`,
+    overall: (t, l) => `${t} tadan <b>${l}</b> ta so'z o'rganildi —`, groupSize: "Guruh hajmi (so'z)", masteryLabel: "Necha marta to'g'ri topilsa — o'rganildi",
+    continueGroup: (n) => `▶ Davom etish: ${n}-guruh`, allDone: "🎉 Hammasi o'rganildi — takrorlash", groupsTitle: (n) => `Guruhlar (${n} ta)`,
+    groupSuffix: "-guruh", stNew: "boshlanmagan", stProgress: "jarayonda", stDone: "tugadi", nextBadge: "⭐ navbatdagi",
+    hardWords: "Qiyin so'zlar", practiceHard: (n) => `Qiyin so'zlarni mashq qilish (${n})`, noHard: "Hali xato qilingan so'z yo'q.",
+    progressTitle: "Progress", exportBtn: "⬇ Progressni yuklab olish (fayl)", importBtn: "⬆ Progressni fayldan tiklash", resetBtn: "🗑 Progressni o'chirish",
+    resetConfirm: "Barcha o'rganish progressi o'chiriladi. Ishonchingiz komilmi?", resetDone: "Progress o'chirildi", cancel: "Bekor qilish",
+    importConfirm: "Hozirgi progress fayldagi progress bilan almashtiriladi. Davom etasizmi?", importDone: "Progress tiklandi ✅", importBad: "Fayl noto'g'ri",
+    learnedToast: "✅ O'rganildi!", lostToast: "Bu so'z yana takrorlanadi", roundDone: "Raund tugadi", groupProgress: (l, t) => `Guruh: ${t} tadan ${l} ta o'rganildi`,
+    groupDoneTitle: (n) => `🎉 ${n}-guruh tugadi!`, groupDoneText: (t) => `Barcha ${t} ta so'z o'rganildi. Barakalla!`,
+    nextGroup: "Keyingi guruh →", keepGoing: "Davom etish", toGroups: "Guruhlar ro'yxati", counter: "hisob",
   },
 };
 
@@ -100,17 +112,26 @@ function makeQuestion(w) {
 
 // ---------- quiz flow ----------
 function startQuiz(pool) {
+  session = null;
   lastPool = pool;
   questions = shuffle(pool).map(makeQuestion);
   idx = 0; correct = 0; mistakes = [];
   show("quiz"); render();
 }
 
+function startSession(sess, title) {
+  session = sess; session.title = title;
+  questions = [makeQuestion(session.pick())]; idx = 0; correct = 0; mistakes = [];
+  show("quiz"); render();
+}
+
 function render() {
   const q = questions[idx];
-  $("progress").textContent = `${idx + 1} / ${questions.length}`;
+  $("progress").textContent = session
+    ? `${session.title} · ${idx + 1} / ${session.roundLen}`
+    : `${idx + 1} / ${questions.length}`;
   $("score").textContent = `✓ ${correct}`;
-  $("barFill").style.width = `${(idx / questions.length) * 100}%`;
+  $("barFill").style.width = `${(idx / (session ? session.roundLen : questions.length)) * 100}%`;
   $("qtype").textContent = q.label;
   const p = q.prompt;
   $("prompt").innerHTML = p.listen
@@ -134,9 +155,16 @@ function answer(q, o, btn) {
   q.answered = true;
   q.options.forEach((x) => { x.el.disabled = true; if (x.w === q.answer) x.el.classList.add("correct"); });
   const a = q.options.find((x) => x.w === q.answer);
-  const info = `<span class="sub">${esc(gloss(q.answer))} ${speakBtn(q.answer.ko)}</span>`;
+  const ok = o.w === q.answer;
+  let info = `<span class="sub">${esc(gloss(q.answer))} ${speakBtn(q.answer.ko)}</span>`;
+  if (SET.track) {
+    const r = recordAnswer(q.word, ok);
+    if (session) session.note(q.word, ok);
+    info += `<span class="sub counter">${esc(q.word.ko)}: <span class="dots">${dots(r.c)}</span> ${Math.min(r.c, PROG.mastery)}/${PROG.mastery}</span>`;
+    if (r.newly) toast(T.learnedToast); else if (r.lost) toast(T.lostToast);
+  }
   const fb = $("feedback");
-  if (o.w === q.answer) {
+  if (ok) {
     correct++;
     btn.classList.add("chosen");
     fb.className = "feedback ok";
@@ -148,19 +176,48 @@ function answer(q, o, btn) {
     fb.innerHTML = `${esc(T.wrong)} <b>${esc(a.main)}</b>${info}`;
   }
   $("score").textContent = `✓ ${correct}`;
-  $("nextBtn").textContent = idx + 1 < questions.length ? T.next : T.seeResult;
+  $("nextBtn").textContent = session ? (session.justFinished() || idx + 1 >= session.roundLen ? T.seeResult : T.next)
+    : idx + 1 < questions.length ? T.next : T.seeResult;
   $("nextBtn").classList.remove("hidden");
   $("nextBtn").focus({ preventScroll: true });
   fb.scrollIntoView({ block: "nearest", behavior: "smooth" });
 }
 
-function next() { idx++; if (idx < questions.length) render(); else finish(); }
+function next() {
+  if (session) {
+    if (session.justFinished() || idx + 1 >= session.roundLen) return finish();
+    questions.push(makeQuestion(session.pick()));
+  }
+  idx++; if (idx < questions.length) render(); else finish();
+}
 
 function finish() {
   show("result");
-  const pct = Math.round((correct / questions.length) * 100);
-  $("final").innerHTML = `${correct} / ${questions.length}<small>${pct}%</small>`;
+  const asked = questions.filter((q) => q.answered).length;
+  const pct = asked ? Math.round((correct / asked) * 100) : 0;
+  $("final").innerHTML = `${correct} / ${asked}<small>${pct}%</small>`;
   $("retryWrongBtn").disabled = mistakes.length === 0;
+  $("freeActions").classList.toggle("hidden", !!session);
+  $("learnActions").classList.toggle("hidden", !session);
+  $("homeBtn").classList.toggle("hidden", !!session);
+  $("resultTitle").textContent = T.result;
+  $("resultNote").textContent = "";
+  if (session) {
+    const la = $("learnActions"); la.innerHTML = "";
+    const add = (label, cls, fn) => { const b = document.createElement("button"); b.textContent = label; if (cls) b.className = cls; b.onclick = fn; la.appendChild(b); };
+    const s = session;
+    if (s.justFinished()) {
+      const gs = groups(), gi = s.group.n - 1;
+      $("resultTitle").textContent = T.groupDoneTitle(s.group.n);
+      $("resultNote").textContent = T.groupDoneText(s.group.words.length);
+      if (gi + 1 < gs.length) add(T.nextGroup, "primary", () => startGroup(gi + 1));
+    } else {
+      $("resultTitle").textContent = T.roundDone;
+      if (s.group) $("resultNote").textContent = T.groupProgress(groupLearned(s.group), s.group.words.length);
+      add(T.keepGoing, "primary", () => { s.wasDone = s.group ? groupDone(s.group) : false; startSession(s, s.title); });
+    }
+    add(T.toGroups, "", showStart);
+  }
   const r = $("review");
   if (!mistakes.length) { r.innerHTML = `<h3>${esc(T.noMistakes)}</h3>`; return; }
   r.innerHTML = `<h3>${esc(T.mistakes)} (${mistakes.length})</h3>` + mistakes.map(({ q, chosen }) => {
@@ -211,7 +268,7 @@ function buildStart() {
   [10, 20, 30, 50, "all"].forEach((c) => counts.appendChild(chip(c === "all" ? T.all : String(c), c === count, (b) => {
     count = c; [...counts.children].forEach((x) => x.classList.toggle("on", x === b));
   })));
-  show("start");
+  showStart();
 }
 
 function loadSet(key) {
@@ -238,6 +295,9 @@ document.addEventListener("keydown", (e) => {
 });
 $("retryBtn").onclick = () => startQuiz(lastPool);
 $("retryWrongBtn").onclick = () => startQuiz([...new Set(mistakes.map((m) => m.q.word))]);
-$("homeBtn").onclick = () => show("start");
+$("homeBtn").onclick = showStart;
+$("quitBtn").onclick = () => (questions.some((q) => q.answered) ? finish() : showStart());
+$("importFile").onchange = (e) => { if (e.target.files[0]) importProgress(e.target.files[0]); e.target.value = ""; };
+function showStart() { session = null; renderModeTabs(); show("start"); }
 
 loadSet(new URLSearchParams(location.search).get("set") || "textbook");
