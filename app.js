@@ -9,6 +9,8 @@ const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 const SETS = {
   textbook: { file: "words.json", tab: "📘 Darslik (4·6·8과)", lang: "en" },
   market: { file: "market.json", tab: "🛒 Bozor ishi", lang: "uz", track: true },
+  chicken: { file: "chicken.json", tab: "🍗 Tovuq do'koni", lang: "uz", track: true, title: "치킨집 일 — Tovuq do'koni",
+    summary: (n) => `Tovuq do'konida (oshxona, idish yuvish) ish uchun ${n} ta so'z va ibora. Har safar savollar, variantlar va savol turlari yangidan aralashadi.` },
 };
 const TEXT = {
   en: {
@@ -235,9 +237,9 @@ function chip(label, on, onClick) { const b = document.createElement("button"); 
 
 // ---------- start screen ----------
 function buildStart() {
-  document.title = T.title;
-  $("title").textContent = T.title;
-  $("summary").textContent = T.summary(WORDS.length);
+  document.title = SET.title || T.title;
+  $("title").textContent = SET.title || T.title;
+  $("summary").textContent = (SET.summary || T.summary)(WORDS.length);
   $("lblTopics").textContent = T.topics; $("lblCount").textContent = T.questions;
   $("startBtn").textContent = T.start; $("resultTitle").textContent = T.result;
   $("retryBtn").textContent = T.retry; $("retryWrongBtn").textContent = T.retryWrong; $("homeBtn").textContent = T.home;

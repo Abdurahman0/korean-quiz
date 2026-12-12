@@ -1,0 +1,999 @@
+{
+ "title": "치킨집 일 — Tovuq do'koni",
+ "lang": "uz",
+ "source": "Fried-chicken shop kitchen/dishwashing job vocabulary (user request, 2026-12-12)",
+ "categories": {
+  "interview": "Suhbat (intervyu)",
+  "replies": "Javoblar",
+  "boss": "Xo'jayin gaplari",
+  "commands": "Buyruqlar",
+  "menu": "Menyu va buyurtma",
+  "kitchen": "Oshxona ishi",
+  "dishes": "Idish yuvish",
+  "items": "Oshxona buyumlari",
+  "cleaning": "Tozalash va yopish",
+  "time": "Vaqt va ish jadvali"
+ },
+ "words": [
+  {
+   "ko": "면접 보러 왔습니다",
+   "uz": "suhbatga keldim",
+   "cat": "interview"
+  },
+  {
+   "ko": "면접",
+   "uz": "suhbat (intervyu)",
+   "cat": "interview"
+  },
+  {
+   "ko": "이력서",
+   "uz": "rezyume",
+   "cat": "interview"
+  },
+  {
+   "ko": "저는 우즈베키스탄에서 왔습니다",
+   "uz": "men O'zbekistondan keldim",
+   "cat": "interview"
+  },
+  {
+   "ko": "동아대학교 학생입니다",
+   "uz": "Dong-A universiteti talabasiman",
+   "cat": "interview"
+  },
+  {
+   "ko": "한국어를 조금 할 수 있어요",
+   "uz": "koreyschani ozroq bilaman",
+   "cat": "interview"
+  },
+  {
+   "ko": "열심히 배우고 있어요",
+   "uz": "astoydil o'rganyapman",
+   "cat": "interview"
+  },
+  {
+   "ko": "열심히 하겠습니다",
+   "uz": "astoydil ishlayman",
+   "cat": "interview"
+  },
+  {
+   "ko": "언제부터 일할 수 있어요?",
+   "uz": "qachondan ishlay olaman?",
+   "cat": "interview"
+  },
+  {
+   "ko": "주 5일 일할 수 있어요",
+   "uz": "haftada 5 kun ishlay olaman",
+   "cat": "interview"
+  },
+  {
+   "ko": "저녁에 시간이 있어요",
+   "uz": "kechqurun vaqtim bor",
+   "cat": "interview"
+  },
+  {
+   "ko": "지금 방학이에요",
+   "uz": "hozir ta'til",
+   "cat": "interview"
+  },
+  {
+   "ko": "외국인등록증",
+   "uz": "ARC (chet ellik karta)",
+   "cat": "interview"
+  },
+  {
+   "ko": "비자",
+   "uz": "viza",
+   "cat": "interview"
+  },
+  {
+   "ko": "시간제 취업 허가",
+   "uz": "part-time ishlash ruxsati",
+   "cat": "interview"
+  },
+  {
+   "ko": "서류에 사인해 주실 수 있나요?",
+   "uz": "hujjatga imzo qo'yib bera olasizmi?",
+   "cat": "interview"
+  },
+  {
+   "ko": "경험이 없어요",
+   "uz": "tajribam yo'q",
+   "cat": "interview"
+  },
+  {
+   "ko": "식당에서 일한 적이 있어요",
+   "uz": "restoranda ishlaganman",
+   "cat": "interview"
+  },
+  {
+   "ko": "집이 가까워요",
+   "uz": "uyim yaqin",
+   "cat": "interview"
+  },
+  {
+   "ko": "시급",
+   "uz": "soatbay ish haqi",
+   "cat": "interview"
+  },
+  {
+   "ko": "월급",
+   "uz": "oylik",
+   "cat": "interview"
+  },
+  {
+   "ko": "근무 시간",
+   "uz": "ish vaqti",
+   "cat": "interview"
+  },
+  {
+   "ko": "근로계약서",
+   "uz": "mehnat shartnomasi",
+   "cat": "interview"
+  },
+  {
+   "ko": "네, 알겠습니다",
+   "uz": "ha, tushundim",
+   "cat": "replies"
+  },
+  {
+   "ko": "다시 한 번 말씀해 주세요",
+   "uz": "yana bir marta ayting",
+   "cat": "replies"
+  },
+  {
+   "ko": "천천히 말씀해 주세요",
+   "uz": "sekinroq gapiring",
+   "cat": "replies"
+  },
+  {
+   "ko": "잘 모르겠어요",
+   "uz": "yaxshi tushunmadim",
+   "cat": "replies"
+  },
+  {
+   "ko": "가르쳐 주세요",
+   "uz": "o'rgatib qo'ying",
+   "cat": "replies"
+  },
+  {
+   "ko": "이거 어디에 놓아요?",
+   "uz": "buni qayerga qo'yay?",
+   "cat": "replies"
+  },
+  {
+   "ko": "다 했어요",
+   "uz": "tugatdim",
+   "cat": "replies"
+  },
+  {
+   "ko": "다음에 뭐 할까요?",
+   "uz": "keyin nima qilay?",
+   "cat": "replies"
+  },
+  {
+   "ko": "죄송합니다",
+   "uz": "kechirasiz (uzr)",
+   "cat": "replies"
+  },
+  {
+   "ko": "감사합니다",
+   "uz": "rahmat",
+   "cat": "replies"
+  },
+  {
+   "ko": "수고하셨습니다",
+   "uz": "ishingizga rahmat (ketayotganda)",
+   "cat": "replies"
+  },
+  {
+   "ko": "내일 봬요",
+   "uz": "ertaga ko'rishguncha",
+   "cat": "replies"
+  },
+  {
+   "ko": "잠깐만요",
+   "uz": "bir daqiqa",
+   "cat": "replies"
+  },
+  {
+   "ko": "괜찮아요",
+   "uz": "hammasi joyida / bo'ladi",
+   "cat": "replies"
+  },
+  {
+   "ko": "도와 드릴까요?",
+   "uz": "yordam beraymi?",
+   "cat": "replies"
+  },
+  {
+   "ko": "이거 씻어 주세요",
+   "uz": "buni yuvib bering",
+   "cat": "boss"
+  },
+  {
+   "ko": "여기 놓으세요",
+   "uz": "bu yerga qo'ying",
+   "cat": "boss"
+  },
+  {
+   "ko": "조심하세요, 뜨거워요!",
+   "uz": "ehtiyot bo'ling, issiq!",
+   "cat": "boss"
+  },
+  {
+   "ko": "오늘 바빠요",
+   "uz": "bugun band (ish ko'p)",
+   "cat": "boss"
+  },
+  {
+   "ko": "손님이 많아요",
+   "uz": "mijoz ko'p",
+   "cat": "boss"
+  },
+  {
+   "ko": "쉬세요",
+   "uz": "dam oling",
+   "cat": "boss"
+  },
+  {
+   "ko": "퇴근하세요",
+   "uz": "uyga ketavering (ish tugadi)",
+   "cat": "boss"
+  },
+  {
+   "ko": "출근",
+   "uz": "ishga kelish",
+   "cat": "boss"
+  },
+  {
+   "ko": "퇴근",
+   "uz": "ishdan ketish",
+   "cat": "boss"
+  },
+  {
+   "ko": "끝났어요?",
+   "uz": "tugatdingizmi?",
+   "cat": "boss"
+  },
+  {
+   "ko": "빨리 해 주세요",
+   "uz": "tezroq qiling",
+   "cat": "boss"
+  },
+  {
+   "ko": "천천히 해도 돼요",
+   "uz": "sekin qilsangiz ham bo'ladi",
+   "cat": "boss"
+  },
+  {
+   "ko": "손 씻으세요",
+   "uz": "qo'lingizni yuving",
+   "cat": "boss"
+  },
+  {
+   "ko": "장갑 끼세요",
+   "uz": "qo'lqop kiying",
+   "cat": "boss"
+  },
+  {
+   "ko": "앞치마 입으세요",
+   "uz": "fartuk kiying",
+   "cat": "boss"
+  },
+  {
+   "ko": "이렇게 하세요",
+   "uz": "mana bunday qiling",
+   "cat": "boss"
+  },
+  {
+   "ko": "잘했어요",
+   "uz": "barakalla (yaxshi qildingiz)",
+   "cat": "boss"
+  },
+  {
+   "ko": "배달 왔어요",
+   "uz": "kuryer keldi",
+   "cat": "boss"
+  },
+  {
+   "ko": "주문 들어왔어요",
+   "uz": "buyurtma tushdi",
+   "cat": "boss"
+  },
+  {
+   "ko": "내일 몇 시에 와요?",
+   "uz": "ertaga soat nechada kelasiz?",
+   "cat": "boss"
+  },
+  {
+   "ko": "씻어",
+   "uz": "yuv",
+   "cat": "commands",
+   "polite": "씻으세요"
+  },
+  {
+   "ko": "닦아",
+   "uz": "art (sur)",
+   "cat": "commands",
+   "polite": "닦으세요"
+  },
+  {
+   "ko": "정리해",
+   "uz": "tartibga sol",
+   "cat": "commands",
+   "polite": "정리하세요"
+  },
+  {
+   "ko": "치워",
+   "uz": "yig'ishtir",
+   "cat": "commands",
+   "polite": "치우세요"
+  },
+  {
+   "ko": "버려",
+   "uz": "tashla",
+   "cat": "commands",
+   "polite": "버리세요"
+  },
+  {
+   "ko": "담아",
+   "uz": "sol (idishga)",
+   "cat": "commands",
+   "polite": "담으세요"
+  },
+  {
+   "ko": "포장해",
+   "uz": "qadoqla",
+   "cat": "commands",
+   "polite": "포장하세요"
+  },
+  {
+   "ko": "가져와",
+   "uz": "olib kel",
+   "cat": "commands",
+   "polite": "가져오세요"
+  },
+  {
+   "ko": "갖다 놔",
+   "uz": "olib borib qo'y",
+   "cat": "commands",
+   "polite": "갖다 놓으세요"
+  },
+  {
+   "ko": "꺼내",
+   "uz": "olib chiq",
+   "cat": "commands",
+   "polite": "꺼내세요"
+  },
+  {
+   "ko": "넣어",
+   "uz": "ichiga sol",
+   "cat": "commands",
+   "polite": "넣으세요"
+  },
+  {
+   "ko": "뒤집어",
+   "uz": "ag'dar",
+   "cat": "commands",
+   "polite": "뒤집으세요"
+  },
+  {
+   "ko": "잘라",
+   "uz": "kes",
+   "cat": "commands",
+   "polite": "자르세요"
+  },
+  {
+   "ko": "섞어",
+   "uz": "aralashtir",
+   "cat": "commands",
+   "polite": "섞으세요"
+  },
+  {
+   "ko": "채워",
+   "uz": "to'ldir",
+   "cat": "commands",
+   "polite": "채우세요"
+  },
+  {
+   "ko": "확인해",
+   "uz": "tekshir",
+   "cat": "commands",
+   "polite": "확인하세요"
+  },
+  {
+   "ko": "불 꺼",
+   "uz": "olovni o'chir",
+   "cat": "commands",
+   "polite": "불 끄세요"
+  },
+  {
+   "ko": "불 켜",
+   "uz": "olovni yoq",
+   "cat": "commands",
+   "polite": "불 켜세요"
+  },
+  {
+   "ko": "문 닫아",
+   "uz": "eshikni yop",
+   "cat": "commands",
+   "polite": "문 닫으세요"
+  },
+  {
+   "ko": "기다려",
+   "uz": "kut",
+   "cat": "commands",
+   "polite": "기다리세요"
+  },
+  {
+   "ko": "치킨",
+   "uz": "tovuq (qovurilgan)",
+   "cat": "menu"
+  },
+  {
+   "ko": "후라이드",
+   "uz": "oddiy qovurilgan tovuq",
+   "cat": "menu"
+  },
+  {
+   "ko": "양념치킨",
+   "uz": "sousli tovuq",
+   "cat": "menu"
+  },
+  {
+   "ko": "간장치킨",
+   "uz": "soya sousli tovuq",
+   "cat": "menu"
+  },
+  {
+   "ko": "반반",
+   "uz": "yarim-yarim",
+   "cat": "menu"
+  },
+  {
+   "ko": "순살",
+   "uz": "suyaksiz",
+   "cat": "menu"
+  },
+  {
+   "ko": "뼈",
+   "uz": "suyakli",
+   "cat": "menu"
+  },
+  {
+   "ko": "날개",
+   "uz": "qanot",
+   "cat": "menu"
+  },
+  {
+   "ko": "다리",
+   "uz": "son (oyoq)",
+   "cat": "menu"
+  },
+  {
+   "ko": "닭",
+   "uz": "tovuq (xom go'sht)",
+   "cat": "menu"
+  },
+  {
+   "ko": "치킨무",
+   "uz": "tuzlangan turp (oq kubiklar)",
+   "cat": "menu"
+  },
+  {
+   "ko": "콜라",
+   "uz": "kola",
+   "cat": "menu"
+  },
+  {
+   "ko": "사이다",
+   "uz": "sayda (shirin gazli suv)",
+   "cat": "menu"
+  },
+  {
+   "ko": "맥주",
+   "uz": "pivo",
+   "cat": "menu"
+  },
+  {
+   "ko": "감자튀김",
+   "uz": "kartoshka fri",
+   "cat": "menu"
+  },
+  {
+   "ko": "소스",
+   "uz": "sous",
+   "cat": "menu"
+  },
+  {
+   "ko": "주문",
+   "uz": "buyurtma",
+   "cat": "menu"
+  },
+  {
+   "ko": "포장",
+   "uz": "olib ketish / qadoqlash",
+   "cat": "menu"
+  },
+  {
+   "ko": "배달",
+   "uz": "yetkazib berish",
+   "cat": "menu"
+  },
+  {
+   "ko": "영수증",
+   "uz": "chek",
+   "cat": "menu"
+  },
+  {
+   "ko": "한 마리",
+   "uz": "bitta butun tovuq",
+   "cat": "menu"
+  },
+  {
+   "ko": "반 마리",
+   "uz": "yarim tovuq",
+   "cat": "menu"
+  },
+  {
+   "ko": "매운맛",
+   "uz": "achchiq ta'm",
+   "cat": "menu"
+  },
+  {
+   "ko": "튀기다",
+   "uz": "qovurmoq (yog'da)",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "기름",
+   "uz": "yog'",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "튀김가루",
+   "uz": "qovurish uni",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "반죽",
+   "uz": "suyuq xamir",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "재료 손질",
+   "uz": "masalliqni tayyorlash",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "손질하다",
+   "uz": "tozalab tayyorlamoq",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "양념",
+   "uz": "ziravor / sous",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "소금",
+   "uz": "tuz",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "설탕",
+   "uz": "shakar",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "마늘",
+   "uz": "sarimsoq",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "파",
+   "uz": "ko'k piyoz",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "양파",
+   "uz": "piyoz",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "데우다",
+   "uz": "isitmoq",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "식히다",
+   "uz": "sovutmoq",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "뜨거워요",
+   "uz": "issiq",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "차가워요",
+   "uz": "sovuq",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "냉장고",
+   "uz": "muzlatkich (sovutkich)",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "냉동고",
+   "uz": "muzlatgich (muzlatish kamerasi)",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "유통기한",
+   "uz": "yaroqlilik muddati",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "위생",
+   "uz": "gigiyena",
+   "cat": "kitchen"
+  },
+  {
+   "ko": "설거지",
+   "uz": "idish yuvish",
+   "cat": "dishes"
+  },
+  {
+   "ko": "설거지하다",
+   "uz": "idish yuvmoq",
+   "cat": "dishes"
+  },
+  {
+   "ko": "그릇",
+   "uz": "kosa (idish)",
+   "cat": "dishes"
+  },
+  {
+   "ko": "접시",
+   "uz": "likopcha",
+   "cat": "dishes"
+  },
+  {
+   "ko": "컵",
+   "uz": "stakan",
+   "cat": "dishes"
+  },
+  {
+   "ko": "쟁반",
+   "uz": "patnis",
+   "cat": "dishes"
+  },
+  {
+   "ko": "세제",
+   "uz": "yuvish vositasi",
+   "cat": "dishes"
+  },
+  {
+   "ko": "수세미",
+   "uz": "idish yuvish gubkasi",
+   "cat": "dishes"
+  },
+  {
+   "ko": "고무장갑",
+   "uz": "rezina qo'lqop",
+   "cat": "dishes"
+  },
+  {
+   "ko": "헹구다",
+   "uz": "chaymoq",
+   "cat": "dishes"
+  },
+  {
+   "ko": "물기",
+   "uz": "namlik (suv tomchilari)",
+   "cat": "dishes"
+  },
+  {
+   "ko": "건조대",
+   "uz": "quritish tokchasi",
+   "cat": "dishes"
+  },
+  {
+   "ko": "식기세척기",
+   "uz": "idish yuvish mashinasi",
+   "cat": "dishes"
+  },
+  {
+   "ko": "기름때",
+   "uz": "yog' dog'i",
+   "cat": "dishes"
+  },
+  {
+   "ko": "뜨거운 물",
+   "uz": "issiq suv",
+   "cat": "dishes"
+  },
+  {
+   "ko": "찬물",
+   "uz": "sovuq suv",
+   "cat": "dishes"
+  },
+  {
+   "ko": "앞치마",
+   "uz": "fartuk",
+   "cat": "items"
+  },
+  {
+   "ko": "행주",
+   "uz": "idish latta",
+   "cat": "items"
+  },
+  {
+   "ko": "수건",
+   "uz": "sochiq",
+   "cat": "items"
+  },
+  {
+   "ko": "냄비",
+   "uz": "qozon",
+   "cat": "items"
+  },
+  {
+   "ko": "프라이팬",
+   "uz": "tova",
+   "cat": "items"
+  },
+  {
+   "ko": "튀김기",
+   "uz": "fritur (qovurish apparati)",
+   "cat": "items"
+  },
+  {
+   "ko": "집게",
+   "uz": "qisqich",
+   "cat": "items"
+  },
+  {
+   "ko": "국자",
+   "uz": "cho'mich",
+   "cat": "items"
+  },
+  {
+   "ko": "칼",
+   "uz": "pichoq",
+   "cat": "items"
+  },
+  {
+   "ko": "도마",
+   "uz": "taxtacha (kesish uchun)",
+   "cat": "items"
+  },
+  {
+   "ko": "가위",
+   "uz": "qaychi",
+   "cat": "items"
+  },
+  {
+   "ko": "포장 용기",
+   "uz": "qadoqlash idishi",
+   "cat": "items"
+  },
+  {
+   "ko": "비닐봉지",
+   "uz": "polietilen paket",
+   "cat": "items"
+  },
+  {
+   "ko": "상자",
+   "uz": "quti",
+   "cat": "items"
+  },
+  {
+   "ko": "젓가락",
+   "uz": "cho'p (tayoqcha)",
+   "cat": "items"
+  },
+  {
+   "ko": "숟가락",
+   "uz": "qoshiq",
+   "cat": "items"
+  },
+  {
+   "ko": "휴지",
+   "uz": "salfetka / qog'oz",
+   "cat": "items"
+  },
+  {
+   "ko": "물티슈",
+   "uz": "nam salfetka",
+   "cat": "items"
+  },
+  {
+   "ko": "청소",
+   "uz": "tozalash",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "바닥 청소",
+   "uz": "pol tozalash",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "걸레",
+   "uz": "pol latta",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "빗자루",
+   "uz": "supurgi",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "대걸레",
+   "uz": "shvabra",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "쓰레기",
+   "uz": "axlat",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "음식물 쓰레기",
+   "uz": "ovqat chiqindisi",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "분리수거",
+   "uz": "chiqindini saralash",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "재활용",
+   "uz": "qayta ishlash (plastik, shisha)",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "쓰레기봉투",
+   "uz": "axlat qopi",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "마감",
+   "uz": "yopish (ish oxiri tozalash)",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "오픈",
+   "uz": "ochish (ish boshlash)",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "테이블 닦기",
+   "uz": "stol artish",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "화장실 청소",
+   "uz": "hojatxona tozalash",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "미끄러워요",
+   "uz": "sirpanchiq",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "더러워요",
+   "uz": "iflos",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "깨끗해요",
+   "uz": "toza",
+   "cat": "cleaning"
+  },
+  {
+   "ko": "저녁 6시",
+   "uz": "kechki soat 6",
+   "cat": "time"
+  },
+  {
+   "ko": "10시까지",
+   "uz": "soat 10 gacha",
+   "cat": "time"
+  },
+  {
+   "ko": "바쁘면 11시까지",
+   "uz": "band bo'lsa soat 11 gacha",
+   "cat": "time"
+  },
+  {
+   "ko": "일주일에 5번",
+   "uz": "haftada 5 marta",
+   "cat": "time"
+  },
+  {
+   "ko": "주말",
+   "uz": "dam olish kunlari",
+   "cat": "time"
+  },
+  {
+   "ko": "평일",
+   "uz": "ish kunlari",
+   "cat": "time"
+  },
+  {
+   "ko": "오늘",
+   "uz": "bugun",
+   "cat": "time"
+  },
+  {
+   "ko": "내일",
+   "uz": "ertaga",
+   "cat": "time"
+  },
+  {
+   "ko": "모레",
+   "uz": "indinga",
+   "cat": "time"
+  },
+  {
+   "ko": "쉬는 날",
+   "uz": "dam olish kuni",
+   "cat": "time"
+  },
+  {
+   "ko": "월요일",
+   "uz": "dushanba",
+   "cat": "time"
+  },
+  {
+   "ko": "화요일",
+   "uz": "seshanba",
+   "cat": "time"
+  },
+  {
+   "ko": "수요일",
+   "uz": "chorshanba",
+   "cat": "time"
+  },
+  {
+   "ko": "목요일",
+   "uz": "payshanba",
+   "cat": "time"
+  },
+  {
+   "ko": "금요일",
+   "uz": "juma",
+   "cat": "time"
+  },
+  {
+   "ko": "토요일",
+   "uz": "shanba",
+   "cat": "time"
+  },
+  {
+   "ko": "일요일",
+   "uz": "yakshanba",
+   "cat": "time"
+  },
+  {
+   "ko": "지각",
+   "uz": "kechikish",
+   "cat": "time"
+  },
+  {
+   "ko": "일찍",
+   "uz": "erta",
+   "cat": "time"
+  },
+  {
+   "ko": "늦게",
+   "uz": "kech",
+   "cat": "time"
+  }
+ ]
+}

@@ -129,7 +129,7 @@ function renderModeTabs() {
   const mode = tracked ? getMode() : "free";
   $("learnPanel").classList.toggle("hidden", mode !== "learn");
   $("freePanel").classList.toggle("hidden", mode !== "free");
-  $("summary").textContent = mode === "learn" ? T.learnSummary(PROG.mastery) : T.summary(WORDS.length);
+  $("summary").textContent = mode === "learn" ? T.learnSummary(PROG.mastery) : (SET.summary || T.summary)(WORDS.length);
   if (!tracked) return;
   const box = $("modes"); box.innerHTML = "";
   [["learn", T.modeLearn], ["free", T.modeFree]].forEach(([k, label]) => box.appendChild(chip(label, k === mode, () => setMode(k))));
